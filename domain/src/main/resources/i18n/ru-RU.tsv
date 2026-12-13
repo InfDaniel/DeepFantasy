@@ -1,0 +1,367 @@
+01 Shared world   /   02 Your characters   /   03 Play	01 Мир   /   02 Персонажи   /   03 Игра
+A conclusion is available. Keep acting, or ask the host to open an ending vote.	Доступен финал. Продолжайте или попросите ведущего открыть голосование.
+A new setting and opening	Новый мир и вступление
+AI builds daily life, history, rules, relationships and an actionable opening, combining fresh ideas and avoiding recent worlds.	ИИ создаёт быт, историю, правила, отношения и завязку с возможностями действий, избегая недавних миров.
+API base URL	Базовый URL API
+API key (if required)	Ключ API (если нужен)
+Accepted. Waiting for other players.	Принято. Ожидаются другие игроки.
+Access the save folder or schedule a move on the next launch.	Откройте папку или запланируйте перенос при запуске.
+Action accepted. Waiting for the next passage.	Действие принято. Ожидается продолжение.
+Action resolution	Разрешение действий
+Add a model connection	Добавить подключение
+Adjust interface density and story typography.	Настройте плотность интерфейса и текст.
+Advancing the story…	История продолжается…
+Age	Возраст
+Agree	Согласиться
+Agree and join	Согласиться и войти
+All	Все
+All models	Все модели
+App	Приложение
+Appearance	Оформление
+Applies to navigation, buttons, and status labels.	Для навигации, кнопок и статусов.
+Archive	В архив
+Archived	В архиве
+At least two players must join, and everyone at the table must confirm a character.	Нужны хотя бы два игрока; каждый должен подтвердить персонажа.
+Authentication failed. Check your API key and model access.	Ошибка авторизации. Проверьте ключ API и доступ к модели.
+Available	Доступные
+Back to library	В библиотеку
+Back to story	К истории
+Background and reason for being here	Прошлое и причина присутствия
+Begin a story	Начать историю
+Begin the story	Начать историю
+Branching script	Ветвящийся сценарий
+By joining you allow this model to process actions, characters, history, world and director facts, and the host to reuse shared public material.	Вход разрешает модели обрабатывать действия, персонажей, историю, мир и данные ведущего, а ведущему — повторно использовать общие публичные материалы.
+By title	По названию
+Cached tokens	Кэшированные токены
+Call details	Сведения о запросах
+Calls	Запросы
+Cancel move	Отменить перенос
+Changes the size of story and replay text.	Размер текста истории и просмотра.
+Character details	Сведения о персонаже
+Character ready	Персонаж готов
+Check the entered details and try again.	Проверьте введённые данные.
+Checking your intent…	Проверяется намерение…
+Choose a TXT / Markdown file	Выбрать TXT / Markdown
+Choose how stories are sorted when the library opens.	Порядок историй при открытии библиотеки.
+Choose location	Выбрать папку
+Choose the app language and how to follow the story.	Выберите язык и способ чтения истории.
+Choose what the library shows up front.	Выберите главное на экране библиотеки.
+Clear search	Очистить поиск
+Clear search and filters	Сбросить поиск и фильтры
+Close submissions	Закрыть приём действий
+Cloud	Облако
+Cloud providers	Облачные провайдеры
+Co-create	Совместное творчество
+Collapse	Свернуть
+Comfortable	Просторно
+Compact	Компактно
+Completed	Завершено
+Confirm character	Подтвердить персонажа
+Connect a model in Settings. Legacy offline samples are disabled; start a new story with a saved world.	Подключите модель в настройках. Старые офлайн-примеры отключены; начните новую историю в сохранённом мире.
+Connect a model to create and play. You can preview presets or prepare your own setting first.	Для творчества и игры подключите модель. Пока можно изучить готовые миры или подготовить свой.
+Connect an AI model	Подключить модель ИИ
+Connect to a local network to invite players.	Для приглашений подключитесь к локальной сети.
+Connection lost. Waiting to reconnect.	Связь потеряна. Ожидание подключения.
+Connection saved for new stories	Подключение сохранено
+Connection verified	Подключение проверено
+Continuation	Продолжение
+Continue	Продолжить
+Continue playing	Продолжить игру
+Continue to lobby	Перейти в лобби
+Copy invitation	Скопировать приглашение
+Copy path	Скопировать путь
+Could not connect. Check the URL and network, and start the local server if applicable.	Нет подключения. Проверьте URL и сеть, запустите локальный сервер при необходимости.
+Could not load the draft.	Не удалось загрузить черновик.
+Could not read generation status. Reopen the world library.	Не удалось прочитать статус. Откройте библиотеку миров снова.
+Couldn't open the folder. Copy the path to access it.	Не удалось открыть папку. Скопируйте путь.
+Create with AI	Создать с ИИ
+Create world and continue	Создать мир и продолжить
+Create your character	Создать персонажа
+Creating character	Создание персонажа
+Creating the world	Создание мира
+Creating world…	Создание мира…
+Current saves	Текущие сохранения
+Custom	Свой
+Custom OpenAI-compatible endpoint	Совместимый с OpenAI API
+Data	Данные
+Data folder	Папка данных
+Data folder path copied	Путь скопирован
+Default for new stories	Модель новых историй
+Default model switched	Модель по умолчанию изменена
+Default player count	Число игроков по умолчанию
+Default sort order	Сортировка по умолчанию
+Default story language	Язык новых историй
+Default turn time	Время хода по умолчанию
+Describe the place, daily life, rules, history and starting situation. Saved worlds can be reused.	Опишите место, быт, правила, историю и начальную ситуацию. Сохранённые миры можно использовать снова.
+Desktop layout	Вид на компьютере
+Drafting character…	Создание персонажа…
+Earlier passages are temporarily unavailable.	Ранние фрагменты временно недоступны.
+Ending	Финал
+Ending generation	Создание финала
+Ending vote	Голосование о завершении
+Endpoint or model not found. Check the base URL, API type and model ID.	Адрес или модель не найдены. Проверьте URL, тип API и ID модели.
+Epilogue	Эпилог
+Equipment	Снаряжение
+Existing stories keep the model they started with.	Существующие истории сохраняют исходную модель.
+Focus reading	Режим чтения
+Follow new passages	Переход к новым фрагментам
+Gender	Пол
+General	Общие
+Generate a world	Создать мир
+Generate draft	Создать черновик
+Generated story	Созданная история
+Hesitate	На миг задуматься
+Hide key	Скрыть ключ
+Host	Ведущий
+Import TXT / MD	Импорт TXT / MD
+Import a file	Импортировать файл
+In	Вход
+In lobby	В лобби
+In progress	Идёт игра
+Input tokens	Входные токены
+Inspect recorded model calls and token usage.	Просмотрите запросы и расход токенов.
+Interface density	Плотность интерфейса
+Interface language	Язык интерфейса
+Invitation copied. Friends can paste it in Join room and create their own characters.	Приглашение скопировано. Друзья могут вставить его при входе и создать персонажей.
+Invitation from host	Приглашение ведущего
+Join a LAN room	Войти по локальной сети
+Join room	Войти в комнату
+Keep draft	Оставить черновик
+Keep playing	Продолжить игру
+Language	Язык
+Last opened	Последнее открытие
+Latest	К последнему
+Library	Библиотека
+Library preferences	Параметры библиотеки
+Line spacing	Межстрочный интервал
+Load earlier passages	Загрузить ранние фрагменты
+Loading…	Загрузка…
+Lobby	Лобби
+Local	Локально
+Local servers	Локальные серверы
+Manage providers, endpoints, and the default for new stories.	Управляйте провайдерами, адресами и моделью новых историй.
+Match the interface	Как в интерфейсе
+Model ID	ID модели
+Model connections	Подключения моделей
+Model gateways	Шлюзы моделей
+Model settings	Настройки модели
+Models & services	Модели и службы
+Move saves	Перенести сохранения
+Multiplayer	Несколько игроков
+Multiplayer story · Before play	Общая история · Подготовка
+My stories	Мои истории
+Name	Имя
+Narrow	Узкий
+Network address for invitations	Сетевой адрес приглашения
+New stories	Новые истории
+New story	Новая история
+Next, each player writes or generates their own character.	Затем каждый игрок создаёт или генерирует своего персонажа.
+Nickname	Никнейм
+No archived worlds.	Нет миров в архиве.
+No external story calls recorded.	Внешние запросы не записаны.
+No matching settings	Настройки не найдены
+No matching worlds in this language. Import, write or create one with AI.	Миров на этом языке не найдено. Импортируйте, напишите или создайте с ИИ.
+No model connected	Модель не подключена
+No stories match this search.	Истории не найдены.
+No worlds in this language yet.	Миров на этом языке пока нет.
+Offline	Нет связи
+On next launch, DeepFantasy copies and checks your saves before switching folders.	При запуске сохранения копируются и проверяются до смены папки.
+Open folder	Открыть папку
+Open setup for The Last Crossing from the library.	Открыть подготовку «Последней переправы» из библиотеки.
+Open story	Открыть историю
+Opening	Начало
+Out	Выход
+Output tokens	Выходные токены
+Overview	Обзор
+Paused	Пауза
+Pending move to 	Перенос в 
+Personal cache, possibly incomplete	Личный кэш, возможны пропуски
+Play setup	Параметры игры
+Play solo or host a room on your local network.	Играйте в одиночку или создайте комнату в локальной сети.
+Players	Игроки
+Players at the table	Игроки за столом
+Prefills how long players have to submit an action.	Время для подачи действия по умолчанию.
+Prepare	Подготовить
+Preselects solo or a multiplayer room.	Предварительный выбор режима игры.
+Preset world	Готовый мир
+Presets and your collection	Готовые миры и коллекция
+Preview room	Посмотреть комнату
+Prologue	Пролог
+Propose ending	Предложить завершение
+Provider rate limit or quota reached. Retry later.	Достигнут лимит запросов или квота. Попробуйте позже.
+Random character with AI	Случайный персонаж с ИИ
+Read background	Прочитать предысторию
+Reading behavior	Поведение чтения
+Recently opened	Недавно открытые
+Reconnect	Переподключиться
+Reconnect to host	Подключиться к ведущему
+Refresh	Обновить
+Refresh addresses	Обновить адреса
+Reload draft	Перезагрузить черновик
+Replace your character draft?	Заменить черновик персонажа?
+Replay & export	Просмотр и экспорт
+Resolving actions…	Разрешение действий…
+Restore	Восстановить
+Retry	Повторить
+Retry this turn	Повторить этот ход
+Return to play	Вернуться к игре
+Round {round}	Ход {round}
+Save a shared setting and opening. Each new story in a world can have a different cast.	Сохраните общий мир и завязку. Каждая новая история может иметь свой состав.
+Save world	Сохранить мир
+Saved	Сохранено
+Saved worlds	Сохранённые миры
+Scroll to a new passage when you are near the bottom.	Переход к новому фрагменту при чтении внизу.
+Search settings	Поиск настроек
+Search stories by title	Поиск по названию
+Search worlds	Найти мир
+Sets spacing between lines of story text.	Интервал между строками истории.
+Sets spacing in lists, forms, and navigation.	Отступы списков, форм и навигации.
+Sets the narrative language and available worlds.	Язык повествования и доступных миров.
+Setting	Мир и его устройство
+Settings	Настройки
+Settings search	Поиск настроек
+Shared world	Общий мир
+Show continue playing	Показывать продолжение игры
+Show key	Показать ключ
+Show starter story	Показывать готовый сюжет
+Show the last playable story opened on this device.	Последняя доступная для продолжения история.
+Solo	Один игрок
+Solo story · Before play	Одиночная история · Подготовка
+Standard	Обычный
+Start a story here	Начать историю здесь
+Start with your idea	Начните со своей идеи
+Storage	Хранилище
+Storage location	Место хранения
+Stories	Истории
+Stories you create or join will be here when you return.	Созданные вами и общие истории появятся здесь.
+Story	История
+Story actions	Действия истории
+Story and replay	История и просмотр
+Story defaults	Параметры новых историй
+Story language	Язык истории
+Story library	Библиотека историй
+Story mode	Режим истории
+Story progression	Развитие истории
+Story replay	Просмотр истории
+Submissions for this round are closed.	Приём действий на этот ход закрыт.
+Submissions have closed. Your draft is retained.	Приём закрыт. Черновик сохранён.
+Submit action	Отправить действие
+Submitted	Отправлено
+Switch saved model	Выбрать сохранённую модель
+Test connection	Проверить подключение
+Text size	Размер текста
+The Last Crossing	Последняя переправа
+The last move failed. Your original saves are open.	Перенос не удался. Открыты исходные сохранения.
+The model did not complete its response. Retry the request.	Ответ не завершён. Повторите запрос.
+The model did not return the expected JSON.	Ответ не соответствует JSON.
+The model reached its output limit. Retry the request.	Достигнут предел вывода. Повторите запрос.
+The model repeated an existing world. Generate it again.	Модель повторила существующий мир. Создайте снова.
+The model returned no text.	Модель не вернула текст.
+The model service is unavailable.	Сервис модели недоступен.
+The model service rejected this request.	Модель отклонила запрос.
+The new draft will replace the name, background and traits when it is ready.	Готовый черновик заменит имя, прошлое и черты.
+The provider declined billing. Check account credit or quota.	Провайдер отклонил оплату. Проверьте баланс и квоту.
+The room is full or play has started.	Комната заполнена или игра началась.
+The scene has changed. Check the current round.	Сцена изменилась. Проверьте текущий ход.
+The world background is too short. Generate it again.	Предыстория слишком короткая. Создайте снова.
+These values prefill new stories. You can change them before creating a room.	Эти значения задаются для новых историй. Их можно изменить до создания комнаты.
+This setting exceeds 12 KB. Shorten it to save.	Объём превышает 12 КБ. Сократите текст для сохранения.
+This story is paused.	История приостановлена.
+This turn could not be processed.	Не удалось обработать ход.
+This turn exceeded the request's context limit.	Превышен предел контекста хода.
+Traits (optional, comma-separated)	Черты (необязательно, через запятую)
+Try the starter story	Попробовать готовый сюжет
+Try “language”, “model”, or “storage”.	Попробуйте «язык», «модель» или «хранилище».
+Turn time in seconds (blank for unlimited)	Время хода в секундах (пусто: без лимита)
+Unlimited	Без лимита
+Usage	Использование
+Use a valid HTTPS base URL. Loopback HTTP is allowed for local servers.	Укажите HTTPS URL. Для локальных серверов разрешён loopback HTTP.
+Use the host’s invitation on the same local network.	Используйте приглашение ведущего в той же локальной сети.
+Used for narration, characters, and worlds.	Для повествования, персонажей и миров.
+Verification sends one sample input. Use a model with JSON output, and tool calling for multiplayer conflicts.	Проверка отправляет тестовый ввод. Нужны JSON и вызов инструментов для конфликтов игроков.
+Verify and set as default	Проверить и выбрать
+Waiting for actions…	Ожидание действий…
+What do you do?	Что вы делаете?
+What will you do?	Что вы сделаете?
+Wide	Широкий
+World background	Предыстория мира
+World generation failed. Try again.	Не удалось создать мир. Повторите попытку.
+World library	Библиотека миров
+World saved.	Мир сохранён.
+World saved. You can now start a story here.	Мир сохранён. Можно начать историю.
+World title	Название мира
+Worlds	Миры
+Write a setting	Написать предысторию
+Write or import	Написать или импортировать
+Use a name from the world to play that person, create someone new, or ask AI for a draft.	Укажите имя героя этого мира, чтобы сыграть за него, придумайте своего или попросите ИИ сделать набросок.
+Actions, thoughts or “spoken words”	Действия, мысли или «реплика»
+Another player has claimed this character. Choose a different name.	Этот персонаж уже занят. Выберите другое имя.
+Write who you are in this world, or generate a draft and make it your own.	Опишите себя в этом мире или сгенерируйте и отредактируйте черновик.
+Write your own	Написать самому
+Writing the continuation…	Создание продолжения…
+Writing the ending…	Создание финала…
+Writing the setting and opening. The world will appear here when ready.	Создаются мир и завязка. Результат появится здесь.
+Your action	Ваше действие
+Your character	Ваш персонаж
+Your identity has no access to this action.	Нет доступа к этому действию.
+Your library is empty	В библиотеке пока пусто
+You’re offline. Your draft is saved on this device.	Нет связи. Черновик сохранён на устройстве.
+You’re ready. The host will start the story.	Вы готовы. Историю начнёт ведущий.
+{count} open seats	Свободных мест: {count}
+{count} players	Игроков: {count}
+{count} ready	Готовы: {count}
+{count} seconds	{count} секунд
+{count} stories	Историй: {count}
+{count}s left	Осталось {count} с
+{stage} failed. Retrying shortly…	Сбой: {stage}. Скоро повторная попытка…
+{stage} failed. {reason} Your submitted action is saved.	Сбой: {stage}. {reason} Действие сохранено.
+Random	Случайно
+Modern life	Современная жизнь
+Relationships and growth	Отношения и взросление
+Travel and adventure	Путешествия и приключения
+Fantasy and myth	Фэнтези и мифы
+Eastern fantasy and wuxia	Восточное фэнтези и уся
+Science fiction and the future	Научная фантастика и будущее
+Mystery and deduction	Детектив и загадки
+History and alternate history	История и альтернативная история
+Management and building	Управление и строительство
+Disaster and survival	Катастрофы и выживание
+Thriller and horror	Триллер и ужасы
+Surrealism and fables	Сюрреализм и притчи
+Warm and comforting	Тёплая и уютная
+Light and humorous	Лёгкая и смешная
+Romantic and lyrical	Романтичная и лиричная
+Wondrous and dreamlike	Чудесная и сказочная
+Mysterious and suspenseful	Таинственная и интригующая
+Tense and thrilling	Напряжённая и захватывающая
+Bold and uplifting	Бодрая и воодушевляющая
+Eerie and frightening	Жуткая и пугающая
+Story type	Тип истории
+Story mood	Атмосфера истории
+Creative preferences	Пожелания к миру
+Extra ideas (optional)	Дополнительные идеи (необязательно)
+Generate world	Создать мир
+Preview and edit	Просмотр и правка
+Return to preview	К просмотру
+Story opening	Завязка истории
+The opening exceeds 2,600 characters. Shorten it to save.	Завязка длиннее 2600 символов. Сократите её для сохранения.
+Regenerate with the same preferences	Создать заново с теми же пожеланиями
+Adjust preferences	Изменить пожелания
+Writing the setting and opening…	Пишем предысторию и завязку…
+Could not read generation status. Generate again.	Не удалось проверить состояние. Повторите генерацию.
+Settings saved in your world library	Миры из вашей коллекции
+Shared world → Your characters → Play	Мир → Персонажи → Игра
+Back to worlds	К списку миров
+Help	Справка
+Getting started guide	Руководство по началу игры
+View guide	Открыть руководство
+Prepare your world	Подготовьте мир
+Move the story forward	Развивайте историю
+Skip	Пропустить
+Back	Назад
+Next	Далее
+Get started	Начать
+In Settings, open Model connections, choose a provider, and verify the connection. Your model creates worlds and continues stories.	Откройте подключение моделей в настройках, выберите поставщика и проверьте связь. Модель создаёт миры и продолжает истории.
+Start a new story with AI, import a file, write a setting, or choose a saved world. Review and edit an AI-generated setting and opening before continuing.	Создайте мир с ИИ, импортируйте файл, напишите свой мир или выберите сохранённый. Просмотрите и отредактируйте фон и завязку перед продолжением.
+In the lobby, each player writes a character or edits one generated with AI. For multiplayer, invite friends on the same local network.	В лобби каждый игрок описывает персонажа или редактирует черновик от ИИ. Для совместной игры пригласите друзей из той же локальной сети.
+Write what your character attempts. AI continues from the action and setting. Pick up your story later from the library.	Опишите, что пытается сделать персонаж. ИИ продолжит историю с учётом действия и мира. Позже вернитесь к ней через библиотеку.

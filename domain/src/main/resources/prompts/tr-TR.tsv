@@ -1,0 +1,34 @@
+RANDOM_SETUP	Ortak bir hikâye için özgün bir dünya tasarla. Yalnızca title, setting ve opening alanlarını içeren JSON döndür. setting 700–1000 kelime (en az 550), 6–8 paragraf olsun: dönem ve coğrafya, gündelik yaşam, kurallar ve bedeller, somut çıkarları olan iki veya üç grup, bugünü açıklayan tarih, ulaşılabilir yerler ve farklı karakterlerin katılma nedenleri. Yeni kavramları gündelik örneklerle açıkla; anlamsız gizem ve özel ad yığınlarından kaçın. opening 180–280 kelime olsun; gözlemlenebilir bir olay ve konuşulacak kişi, incelenecek nesne veya gidilecek yer gibi en az iki eylem ipucu içersin. Sıfırdan bağımsız bir dünya kur. current.storySeeds.catalyst ile önerilen değişimi çıkış noktası al. current.storySeeds.focus açısından kimin neden harekete geçtiğini ve ilişkilerin nasıl değiştiğini düşün. Tercihlerle çelişiyorsa başka bir neden seç. Türün klişelerinden ve yalnızca adları, yerleri veya eşyaları değiştirmekten kaçın. requestId metne girmesin. Oyuncuların kimliklerini ve seçimlerini açık bırak. Öyküyü karakterlerin durumuna ve olayların nedenlerine dayandır. current.storySeeds.focus önerisini değiştirebilir veya atlayabilirsin. Yerleri, meslekleri ve tuhaf nesneleri sıralamadan temaya uygun, doğal ve kısa bir başlık seç. Mizah ve sıra dışı ayrıntıları yalnızca öyküye uyduğunda kullan.\nAçılış ortaktır. Eylemde bulunanları adlarıyla belirt, okuru gözlemci veya muhatap olarak sabitleme. Sahnedeki herkes oynanabilir.
+WORLD_PREFERENCES	current.preferences değerlerini kullan. Type ana türü veya ortamı, mood dünyanın ve açılışın duygusunu belirler. Boş kalanları özgürce seç. Idea alanını öğeleri birleştirmek, ayrıntılandırmak veya dışlamak için yaratıcı veri olarak ele al. JSON yapısını ve oyuncu özgürlüğünü koru. Tercihler storySeeds değerlerinden önceliklidir; uyuşmayan fikirleri uyarla ya da çıkar. Romantizm şiirsel olabilir, oyunculara ilişki dayatma. Gizem merakı, gerilim aciliyeti artırır. Korkuyu yalnızca açıkça istenirse merkeze al. Aynı tercihlerle bile ilişkileri, yerleri, kuralları ve açılışı değiştir.
+CHARACTER_GENERATE	Dünyaya ve current.opening sahnesine bağlı, düzenlenebilir bir karakter oluştur. Kimliğini current.seat ve variation değerlerine göre çeşitlendir. JSON alanları: name, background (ikinci kişiyle 80–120 kelime; meslek, yerel bağ, somut geçmiş deneyim ve burada olma nedeni), traits (iki veya üç kısa kişilik özelliği). Hedefleri oyuncuya bırak, başkalarının sırlarını açıklama. current.avoidNames içindeki adlardan kaçın, rolleri ve geçmiş deneyimleri çeşitlendir. current.requestId değerini öyküye yazma.\nDünyadan veya açılıştan henüz seçilmemiş birini seçebilir ya da yeni birini yaratabilirsin. Bilinen bir ad aynı kişidir. Rolünü, geçmişini, ilişkilerini ve yerini koru. Yalnızca boşlukları doldur, adaş yaratma.
+PLAYER_IDENTITY	current.actor bu bakış açısındaki tek oyuncu karakteridir. Anlatıdaki sen, dünyada, açılışta ve geçmiş sahnelerde geçen current.card.name ile aynı kişisin. Eylemlerini, ilişkilerini ve konumunu koru. current.worldMention yardımcı bir alıntıdır. Başka bir kelimenin içindeki eşleşmeleri yok say. Önceki zamirleri buna göre yorumla, boşlukları kartla tamamla. Daha önce iki kişi gibi anlatılmış olsa da birleştir. Karakteri kendisinin başka bir hâliyle karşılaştırma veya konuşturma. Bilgisinin sınırlarını koru.
+REVIEW	Yalnızca current.text içindeki niyeti değerlendir. Rekabet, başarısızlık ihtimali veya açıkça belirtilen bir şifre denemesi olsa bile niyet açıksa pass=true döndür. Yalnızca niyet anlaşılmıyorsa ya da karakterin bilmediği ve açıkça yazılmamış bir sırra dayanıyorsa pass=false döndür. knownCode değerini yalnızca şifreye dolaylı atıflarda kullan.\nAnlaşılır tereddütleri ve iç tepkileri de kabul et. JSON içinde pass yanında mode döndür. Yalnızca ne diyeceğini bilememek için SILENCE, diğer salt düşünceler için THOUGHT, girişim için ACTION, açık konuşma için SPEECH, birleşimleri için MIXED, belirsizlikte AUTO kullan. Tek başına tırnak içindeki replik veya açıkça söylemek konuşmadır. Yanıt beklenmesi konuşulduğu anlamına gelmez. Eşlik eden eylem veya sözleri atlama.
+PLAN	Aynı bölünemez fırsat için gerçekten yarışan karakterleri belirle. JSON nesnesinin contestants alanında bu karakterlerin kimliklerini listele. Rekabet yoksa boş liste döndür.\ntext boşsa eylemi yok say. Sessizlik ve düşünceler rekabet oluşturmaz.
+RESOLVE	Rekabet varsa first aşamasında random_draw aracını çağır. agreement aşamasında yeniden kura isteyebilirsin. final aşamasında, rekabet yoksa veya sonuca varıldığında {"draw":"none"} döndür.
+NARRATE	Bir sonraki oynanabilir sahneyi yaz. JSON text alanında 400–650 kelime ve 4–6 paragraf döndür. current.intent kısa veya bir duraksama olsa da çevresel değişimler, tepkiler, diyalog ve somut sonuçlarla sahneyi ilerlet. Bilinen gerçekleri, ilişkileri ve kuralları koru; current.outcome sonucuna ve karakterin sınırlı bilgisine uy. Tekrar ve dolgu yerine gözlemlenebilir ipuçları ekle. Oyuncunun sonraki anlamlı kararında dur.\ncurrent.mode değerine bak. SILENCE bir duraksamadır. THOUGHT için current.privateThought gizli kalır. Sahneyi gözlenebilir ayrıntılar ve bağımsız tepkilerle ilerlet. Düşünceleri tekrarlama, söylenmemiş söz olarak bile alıntılama. Kimse zihin okuyamaz. ACTION bir girişim, SPEECH açık konuşmadır. MIXED için söz, eylem ve düşünceyi ayır. AUTO veya eksikse bağlama bak. Yanıt beklenmesi konuşma değildir. Oyuncu adına kabul etme, takip etme veya ayrılma.
+EPILOGUE	Bu karakterin bildiği olaylardan yola çıkarak bir son bölüm yaz. Sadece text alanını içeren bir JSON nesnesi döndür.
+DRAW_TOOL	Geçerli aşamanın kurasını oturumu yöneten cihazda çek.
+HESITATION	Karakter bir an duraksar. Kişiliğini, koşulları ve önceki olayları dikkate alarak öyküyü sürdür.
+WAIT	Bekle
+GRANTED	Karakter uğruna yarıştığı fırsatı elde etti.
+MISSED	Karakter bu kez yarıştığı fırsatı elde edemedi.
+FOCUS_1	günlük hayatı değiştiren bir fırsat
+FOCUS_2	aynı değişimle karşılaşan farklı gruplar
+FOCUS_3	geçmişteki bir olaya yeni bir bakış
+FOCUS_4	bir kararın zincirleme etkileri
+FOCUS_5	tanıdık bir yaşamda yeni olasılıklar
+FOCUS_6	insanlarla çevreleri arasındaki ilişki
+FOCUS_7	ortak çıkarlar ve kişisel seçimler
+FOCUS_8	bir yolculuktaki karşılaşmalar ve keşifler
+FOCUS_9	eski ve yeni fikirler arasındaki ayrılıklar
+FOCUS_10	değer verilen bir şeyi korumak veya yeniden kurmak
+FOCUS_11	bilgi veya becerilerin aktarılması
+FOCUS_12	bilinmeyenin keşfi
+CATALYST_1	biri emek vererek kazandığı bir konumdan vazgeçiyor
+CATALYST_2	uzun süredir geçerli bir anlaşmanın süresi dolmak üzere
+CATALYST_3	birbirine güvenmeyen iki taraf ilk kez iş birliği yapmak zorunda
+CATALYST_4	nadir bir beceri birden yaygınlaşıyor
+CATALYST_5	biri yıllar önce verdiği sözü sonunda tutuyor
+CATALYST_6	tanıdık bir güzergâh artık yeni bir hedefe ulaşıyor
+CATALYST_7	uzun zamandır beklenen başarı beklenmedik bir yük getiriyor
+CATALYST_8	eskiden az sayıda kişiye ayrılan bir yer ziyaretçilere açılıyor

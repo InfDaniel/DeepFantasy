@@ -1,0 +1,367 @@
+01 Shared world   /   02 Your characters   /   03 Play	01 Dünya   /   02 Karakterler   /   03 Oyna
+A conclusion is available. Keep acting, or ask the host to open an ending vote.	Bir son mümkün. Devam et veya ev sahibinden bitiş oylaması iste.
+A new setting and opening	Yeni ortam ve açılış
+AI builds daily life, history, rules, relationships and an actionable opening, combining fresh ideas and avoiding recent worlds.	Yapay zekâ gündelik yaşamı, tarihi, kuralları, ilişkileri ve eyleme açık başlangıcı yeni fikirlerle kurar; son dünyaları tekrarlamaz.
+API base URL	API temel URL
+API key (if required)	API anahtarı (gerekirse)
+Accepted. Waiting for other players.	Kabul edildi. Diğer oyuncular bekleniyor.
+Access the save folder or schedule a move on the next launch.	Kayıt klasörünü aç veya sonraki açılışta taşımayı ayarla.
+Action accepted. Waiting for the next passage.	Eylem kabul edildi. Yeni bölüm bekleniyor.
+Action resolution	Eylem çözümleme
+Add a model connection	Model bağlantısı ekle
+Adjust interface density and story typography.	Arayüz yoğunluğunu ve metin düzenini ayarla.
+Advancing the story…	Hikâye ilerliyor…
+Age	Yaş
+Agree	Kabul et
+Agree and join	Kabul et ve katıl
+All	Tümü
+All models	Tüm modeller
+App	Uygulama
+Appearance	Görünüm
+Applies to navigation, buttons, and status labels.	Gezinme, düğmeler ve durum etiketlerine uygulanır.
+Archive	Arşivle
+Archived	Arşivlenenler
+At least two players must join, and everyone at the table must confirm a character.	En az iki oyuncu katılmalı ve masadaki herkes karakterini onaylamalı.
+Authentication failed. Check your API key and model access.	Kimlik doğrulama başarısız. API anahtarını ve model erişimini kontrol et.
+Available	Kullanılabilir
+Back to library	Kitaplığa dön
+Back to story	Hikâyeye dön
+Background and reason for being here	Geçmişi ve burada bulunma nedeni
+Begin a story	Hikâyeye başla
+Begin the story	Hikâyeyi başlat
+Branching script	Dallanan senaryo
+By joining you allow this model to process actions, characters, history, world and director facts, and the host to reuse shared public material.	Katılarak modelin eylemleri, karakterleri, geçmişi, dünyayı ve yönetmen bilgilerini işlemesine; ev sahibinin ortak açık malzemeyi yeniden kullanmasına izin verirsin.
+By title	Başlığa göre
+Cached tokens	Önbellek belirteçleri
+Call details	Çağrı ayrıntıları
+Calls	Çağrılar
+Cancel move	Taşımayı iptal et
+Changes the size of story and replay text.	Hikâye ve tekrar metninin boyutunu değiştirir.
+Character details	Karakter ayrıntıları
+Character ready	Karakter hazır
+Check the entered details and try again.	Bilgileri kontrol edip yeniden dene.
+Checking your intent…	Niyetin kontrol ediliyor…
+Choose a TXT / Markdown file	TXT / Markdown seç
+Choose how stories are sorted when the library opens.	Kitaplık açıldığında hikâyelerin sırası.
+Choose location	Konum seç
+Choose the app language and how to follow the story.	Uygulama dilini ve hikâyeyi takip biçimini seç.
+Choose what the library shows up front.	Kitaplıkta önce ne gösterileceğini seç.
+Clear search	Aramayı temizle
+Clear search and filters	Aramayı ve filtreleri temizle
+Close submissions	Gönderimleri kapat
+Cloud	Bulut
+Cloud providers	Bulut sağlayıcıları
+Co-create	Birlikte oluştur
+Collapse	Daralt
+Comfortable	Rahat
+Compact	Sıkı
+Completed	Tamamlandı
+Confirm character	Karakteri onayla
+Connect a model in Settings. Legacy offline samples are disabled; start a new story with a saved world.	Ayarlarda model bağla. Eski çevrimdışı örnekler kapalı; kayıtlı dünyada yeni hikâye başlat.
+Connect a model to create and play. You can preview presets or prepare your own setting first.	Oluşturmak ve oynamak için model bağla. Önce hazır dünyalara bakabilir veya arka plan hazırlayabilirsin.
+Connect an AI model	Yapay zekâ modeli bağla
+Connect to a local network to invite players.	Oyuncu davet etmek için yerel ağa bağlan.
+Connection lost. Waiting to reconnect.	Bağlantı kesildi. Yeniden bağlantı bekleniyor.
+Connection saved for new stories	Bağlantı kaydedildi
+Connection verified	Bağlantı doğrulandı
+Continuation	Devam
+Continue	Devam et
+Continue playing	Oynamaya devam et
+Continue to lobby	Lobiye geç
+Copy invitation	Daveti kopyala
+Copy path	Yolu kopyala
+Could not connect. Check the URL and network, and start the local server if applicable.	Bağlanılamadı. URL ve ağı kontrol et; gerekiyorsa yerel sunucuyu başlat.
+Could not load the draft.	Taslak yüklenemedi.
+Could not read generation status. Reopen the world library.	Oluşturma durumu okunamadı. Dünya kitaplığını yeniden aç.
+Couldn't open the folder. Copy the path to access it.	Klasör açılamadı. Yolu kopyalayarak eriş.
+Create with AI	Yapay zekâyla oluştur
+Create world and continue	Dünyayı oluştur ve devam et
+Create your character	Karakterini oluştur
+Creating character	Karakter oluşturuluyor
+Creating the world	Dünya oluşturuluyor
+Creating world…	Dünya oluşturuluyor…
+Current saves	Mevcut kayıtlar
+Custom	Özel
+Custom OpenAI-compatible endpoint	OpenAI uyumlu uç nokta
+Data	Veri
+Data folder	Veri klasörü
+Data folder path copied	Veri yolu kopyalandı
+Default for new stories	Yeni hikâyeler için model
+Default model switched	Varsayılan model değişti
+Default player count	Varsayılan oyuncu sayısı
+Default sort order	Varsayılan sıralama
+Default story language	Varsayılan hikâye dili
+Default turn time	Varsayılan tur süresi
+Describe the place, daily life, rules, history and starting situation. Saved worlds can be reused.	Yeri, gündelik yaşamı, kuralları, tarihi ve başlangıcı anlat. Kayıtlı dünyalar tekrar kullanılabilir.
+Desktop layout	Masaüstü düzeni
+Drafting character…	Karakter hazırlanıyor…
+Earlier passages are temporarily unavailable.	Önceki bölümlere geçici olarak erişilemiyor.
+Ending	Son
+Ending generation	Son oluşturma
+Ending vote	Bitiş oylaması
+Endpoint or model not found. Check the base URL, API type and model ID.	Uç nokta veya model bulunamadı. URL, API türü ve model kimliğini kontrol et.
+Epilogue	Sonsöz
+Equipment	Ekipman
+Existing stories keep the model they started with.	Mevcut hikâyeler başladıkları modeli korur.
+Focus reading	Odaklı okuma
+Follow new passages	Yeni bölümleri takip et
+Gender	Cinsiyet
+General	Genel
+Generate a world	Dünya oluştur
+Generate draft	Taslak oluştur
+Generated story	Oluşturulan hikâye
+Hesitate	Bir an duraksama
+Hide key	Anahtarı gizle
+Host	Ev sahibi
+Import TXT / MD	TXT / MD içe aktar
+Import a file	Dosya içe aktar
+In	Girdi
+In lobby	Lobide
+In progress	Devam ediyor
+Input tokens	Girdi belirteçleri
+Inspect recorded model calls and token usage.	Kayıtlı çağrıları ve belirteç kullanımını incele.
+Interface density	Arayüz yoğunluğu
+Interface language	Arayüz dili
+Invitation copied. Friends can paste it in Join room and create their own characters.	Davet kopyalandı. Arkadaşların Odaya katıl bölümüne yapıştırıp karakter oluşturabilir.
+Invitation from host	Ev sahibinin daveti
+Join a LAN room	Yerel ağ odasına katıl
+Join room	Odaya katıl
+Keep draft	Taslağı koru
+Keep playing	Oynamaya devam et
+Language	Dil
+Last opened	Son açılış
+Latest	En yeni
+Library	Kitaplık
+Library preferences	Kitaplık tercihleri
+Line spacing	Satır aralığı
+Load earlier passages	Önceki bölümleri yükle
+Loading…	Yükleniyor…
+Lobby	Lobi
+Local	Yerel
+Local servers	Yerel sunucular
+Manage providers, endpoints, and the default for new stories.	Sağlayıcıları, uç noktaları ve varsayılan modeli yönet.
+Match the interface	Arayüzle aynı
+Model ID	Model kimliği
+Model connections	Model bağlantıları
+Model gateways	Model ağ geçitleri
+Model settings	Model ayarları
+Models & services	Modeller ve hizmetler
+Move saves	Kayıtları taşı
+Multiplayer	Çok oyunculu
+Multiplayer story · Before play	Çok oyunculu hikâye · Hazırlık
+My stories	Hikâyelerim
+Name	Ad
+Narrow	Dar
+Network address for invitations	Davet için ağ adresi
+New stories	Yeni hikâyeler
+New story	Yeni hikâye
+Next, each player writes or generates their own character.	Sonra her oyuncu kendi karakterini yazar veya oluşturur.
+Nickname	Takma ad
+No archived worlds.	Arşivlenmiş dünya yok.
+No external story calls recorded.	Harici hikâye çağrısı kaydedilmedi.
+No matching settings	Eşleşen ayar yok
+No matching worlds in this language. Import, write or create one with AI.	Bu dilde eşleşen dünya yok. İçe aktar, yaz veya yapay zekâyla oluştur.
+No model connected	Model bağlı değil
+No stories match this search.	Eşleşen hikâye yok.
+No worlds in this language yet.	Bu dilde henüz dünya yok.
+Offline	Çevrimdışı
+On next launch, DeepFantasy copies and checks your saves before switching folders.	Sonraki açılışta kayıtlar kopyalanıp doğrulandıktan sonra klasör değişir.
+Open folder	Klasörü aç
+Open setup for The Last Crossing from the library.	Kitaplıktan Son Geçiş ayarlarını aç.
+Open story	Hikâyeyi aç
+Opening	Açılış
+Out	Çıktı
+Output tokens	Çıktı belirteçleri
+Overview	Genel bakış
+Paused	Duraklatıldı
+Pending move to 	Taşınacak konum: 
+Personal cache, possibly incomplete	Kişisel önbellek, eksik olabilir
+Play setup	Oyun ayarları
+Play solo or host a room on your local network.	Tek başına oyna veya yerel ağda oda kur.
+Players	Oyuncular
+Players at the table	Masadaki oyuncular
+Prefills how long players have to submit an action.	Eylem gönderme süresinin varsayılanıdır.
+Prepare	Hazırlan
+Preselects solo or a multiplayer room.	Tek veya çok oyunculu odayı önceden seçer.
+Preset world	Hazır dünya
+Presets and your collection	Hazır dünyalar ve koleksiyonun
+Preview room	Odayı önizle
+Prologue	Önsöz
+Propose ending	Son öner
+Provider rate limit or quota reached. Retry later.	İstek veya kota sınırına ulaşıldı. Daha sonra dene.
+Random character with AI	Yapay zekâyla rastgele karakter
+Read background	Arka planı oku
+Reading behavior	Okuma davranışı
+Recently opened	Son açılanlar
+Reconnect	Yeniden bağlan
+Reconnect to host	Ev sahibine yeniden bağlan
+Refresh	Yenile
+Refresh addresses	Adresleri yenile
+Reload draft	Taslağı yeniden yükle
+Replace your character draft?	Karakter taslağı değiştirilsin mi?
+Replay & export	Tekrar ve dışa aktarma
+Resolving actions…	Eylemler çözümleniyor…
+Restore	Geri yükle
+Retry	Yeniden dene
+Retry this turn	Bu turu yeniden dene
+Return to play	Oyuna dön
+Round {round}	Tur {round}
+Save a shared setting and opening. Each new story in a world can have a different cast.	Ortak arka planı ve açılışı kaydet. Her yeni hikâyenin karakterleri farklı olabilir.
+Save world	Dünyayı kaydet
+Saved	Kaydedildi
+Saved worlds	Kayıtlı dünyalar
+Scroll to a new passage when you are near the bottom.	Sona yakınken yeni bölüme kaydırır.
+Search settings	Ayarları ara
+Search stories by title	Başlığa göre ara
+Search worlds	Dünya ara
+Sets spacing between lines of story text.	Hikâye metninin satır aralığını ayarlar.
+Sets spacing in lists, forms, and navigation.	Liste, form ve gezinme aralığını ayarlar.
+Sets the narrative language and available worlds.	Anlatım dilini ve kullanılabilir dünyaları belirler.
+Setting	Dünya arka planı
+Settings	Ayarlar
+Settings search	Ayar araması
+Shared world	Ortak dünya
+Show continue playing	Devam et seçeneğini göster
+Show key	Anahtarı göster
+Show starter story	Hazır hikâyeyi göster
+Show the last playable story opened on this device.	Bu cihazdaki son oynanabilir hikâyeyi gösterir.
+Solo	Tek oyuncu
+Solo story · Before play	Tek kişilik hikâye · Hazırlık
+Standard	Standart
+Start a story here	Burada hikâye başlat
+Start with your idea	Fikrinden başla
+Storage	Depolama
+Storage location	Depolama konumu
+Stories	Hikâyeler
+Stories you create or join will be here when you return.	Oluşturduğun veya katıldığın hikâyeler burada görünür.
+Story	Hikâye
+Story actions	Hikâye işlemleri
+Story and replay	Hikâye ve tekrar
+Story defaults	Hikâye varsayılanları
+Story language	Hikâye dili
+Story library	Hikâye kitaplığı
+Story mode	Hikâye modu
+Story progression	Hikâye ilerleyişi
+Story replay	Hikâye tekrarı
+Submissions for this round are closed.	Bu tur için gönderimler kapandı.
+Submissions have closed. Your draft is retained.	Gönderimler kapandı. Taslağın korundu.
+Submit action	Eylemi gönder
+Submitted	Gönderildi
+Switch saved model	Kayıtlı modeli değiştir
+Test connection	Bağlantıyı test et
+Text size	Metin boyutu
+The Last Crossing	Son Geçiş
+The last move failed. Your original saves are open.	Taşıma başarısız. Özgün kayıtların açık.
+The model did not complete its response. Retry the request.	Yanıt tamamlanmadı. Yeniden dene.
+The model did not return the expected JSON.	Model beklenen JSON biçimini döndürmedi.
+The model reached its output limit. Retry the request.	Model çıktı sınırına ulaştı. Yeniden dene.
+The model repeated an existing world. Generate it again.	Model mevcut dünyayı tekrarladı. Yeniden oluştur.
+The model returned no text.	Model metin döndürmedi.
+The model service is unavailable.	Model hizmeti kullanılamıyor.
+The model service rejected this request.	Model hizmeti isteği reddetti.
+The new draft will replace the name, background and traits when it is ready.	Yeni taslak hazır olunca adı, geçmişi ve özellikleri değiştirir.
+The provider declined billing. Check account credit or quota.	Sağlayıcı ücretlendirmeyi reddetti. Bakiye veya kotayı kontrol et.
+The room is full or play has started.	Oda dolu veya oyun başladı.
+The scene has changed. Check the current round.	Sahne değişti. Güncel turu kontrol et.
+The world background is too short. Generate it again.	Dünya arka planı çok kısa. Yeniden oluştur.
+These values prefill new stories. You can change them before creating a room.	Yeni hikâyeleri önceden doldurur; oda kurmadan değiştirebilirsin.
+This setting exceeds 12 KB. Shorten it to save.	Arka plan 12 KB sınırını aşıyor. Kaydetmek için kısalt.
+This story is paused.	Hikâye duraklatıldı.
+This turn could not be processed.	Bu tur işlenemedi.
+This turn exceeded the request's context limit.	Bu tur bağlam sınırını aştı.
+Traits (optional, comma-separated)	Özellikler (isteğe bağlı, virgülle ayır)
+Try the starter story	Hazır hikâyeyi dene
+Try “language”, “model”, or “storage”.	“Dil”, “model” veya “depolama” ara.
+Turn time in seconds (blank for unlimited)	Tur süresi, saniye (boş: sınırsız)
+Unlimited	Sınırsız
+Usage	Kullanım
+Use a valid HTTPS base URL. Loopback HTTP is allowed for local servers.	Geçerli HTTPS URL kullan. Yerel sunucularda geri döngü HTTP desteklenir.
+Use the host’s invitation on the same local network.	Aynı yerel ağda ev sahibinin davetini kullan.
+Used for narration, characters, and worlds.	Anlatım, karakterler ve dünyalar için kullanılır.
+Verification sends one sample input. Use a model with JSON output, and tool calling for multiplayer conflicts.	Doğrulama bir test girdisi gönderir. JSON ve çok oyunculu çatışmalarda araç çağırma gerekir.
+Verify and set as default	Doğrula ve varsayılan yap
+Waiting for actions…	Eylemler bekleniyor…
+What do you do?	Ne yapıyorsun?
+What will you do?	Ne yapacaksın?
+Wide	Geniş
+World background	Dünya arka planı
+World generation failed. Try again.	Dünya oluşturulamadı. Yeniden dene.
+World library	Dünya kitaplığı
+World saved.	Dünya kaydedildi.
+World saved. You can now start a story here.	Dünya kaydedildi. Artık burada hikâye başlatabilirsin.
+World title	Dünya adı
+Worlds	Dünyalar
+Write a setting	Arka plan yaz
+Write or import	Yaz veya içe aktar
+Use a name from the world to play that person, create someone new, or ask AI for a draft.	Dünyadaki bir adı kullanarak o kişiyi oyna, yeni birini oluştur veya yapay zekâdan taslak iste.
+Actions, thoughts or “spoken words”	Eylem, düşünce veya “sözler”
+Another player has claimed this character. Choose a different name.	Bu karakteri başka bir oyuncu seçmiş. Başka bir ad seç.
+Write who you are in this world, or generate a draft and make it your own.	Bu dünyada kim olduğunu yaz veya taslak oluşturup kişiselleştir.
+Write your own	Kendin yaz
+Writing the continuation…	Devamı yazılıyor…
+Writing the ending…	Son yazılıyor…
+Writing the setting and opening. The world will appear here when ready.	Arka plan ve açılış yazılıyor. Dünya hazır olunca burada görünür.
+Your action	Eylemin
+Your character	Karakterin
+Your identity has no access to this action.	Bu işlem için yetkin yok.
+Your library is empty	Kitaplığın boş
+You’re offline. Your draft is saved on this device.	Çevrimdışısın. Taslağın bu cihazda kayıtlı.
+You’re ready. The host will start the story.	Hazırsın. Ev sahibi hikâyeyi başlatacak.
+{count} open seats	{count} boş yer
+{count} players	{count} oyuncu
+{count} ready	{count} hazır
+{count} seconds	{count} saniye
+{count} stories	{count} hikâye
+{count}s left	{count} sn kaldı
+{stage} failed. Retrying shortly…	{stage} başarısız. Yeniden deneniyor…
+{stage} failed. {reason} Your submitted action is saved.	{stage} başarısız. {reason} Gönderdiğin eylem kayıtlı.
+Random	Rastgele
+Modern life	Modern yaşam
+Relationships and growth	İlişkiler ve gelişim
+Travel and adventure	Yolculuk ve macera
+Fantasy and myth	Fantastik ve mitoloji
+Eastern fantasy and wuxia	Doğu fantezisi ve wuxia
+Science fiction and the future	Bilim kurgu ve gelecek
+Mystery and deduction	Gizem ve dedektiflik
+History and alternate history	Tarih ve alternatif tarih
+Management and building	Yönetim ve inşa
+Disaster and survival	Felaket ve hayatta kalma
+Thriller and horror	Gerilim ve korku
+Surrealism and fables	Gerçeküstücülük ve fabllar
+Warm and comforting	Sıcak ve huzur veren
+Light and humorous	Neşeli ve mizahi
+Romantic and lyrical	Romantik ve lirik
+Wondrous and dreamlike	Büyüleyici ve düşsel
+Mysterious and suspenseful	Gizemli ve merak uyandıran
+Tense and thrilling	Gergin ve heyecanlı
+Bold and uplifting	Cesur ve ilham veren
+Eerie and frightening	Ürkütücü ve korkutucu
+Story type	Hikâye türü
+Story mood	Hikâyenin havası
+Creative preferences	Yaratım tercihleri
+Extra ideas (optional)	Ek fikirler (isteğe bağlı)
+Generate world	Dünya oluştur
+Preview and edit	Önizle ve düzenle
+Return to preview	Önizlemeye dön
+Story opening	Hikâyenin açılışı
+The opening exceeds 2,600 characters. Shorten it to save.	Açılış 2600 karakteri aşıyor. Kaydetmek için kısaltın.
+Regenerate with the same preferences	Aynı tercihlerle yeniden oluştur
+Adjust preferences	Tercihleri değiştir
+Writing the setting and opening…	Dünya ve açılış yazılıyor…
+Could not read generation status. Generate again.	Oluşturma durumu okunamadı. Yeniden deneyin.
+Settings saved in your world library	Dünya arşivinde kayıtlı ortamlar
+Shared world → Your characters → Play	Dünya → Karakterler → Oyna
+Back to worlds	Dünya arşivine dön
+Help	Yardım
+Getting started guide	Başlangıç rehberi
+View guide	Rehberi aç
+Prepare your world	Dünyanı hazırla
+Move the story forward	Hikâyeyi ilerlet
+Skip	Atla
+Back	Geri
+Next	İleri
+Get started	Başla
+In Settings, open Model connections, choose a provider, and verify the connection. Your model creates worlds and continues stories.	Ayarlarda Model bağlantıları bölümünü aç, bir sağlayıcı seç ve bağlantıyı doğrula. Modelin dünyaları oluşturur ve hikâyeleri sürdürür.
+Start a new story with AI, import a file, write a setting, or choose a saved world. Review and edit an AI-generated setting and opening before continuing.	Yapay zekâyla bir dünya oluştur, dosya içe aktar, kendi ortamını yaz veya kayıtlı bir dünya seç. Devam etmeden önce üretilen ortamı ve açılışı inceleyip düzenle.
+In the lobby, each player writes a character or edits one generated with AI. For multiplayer, invite friends on the same local network.	Lobide her oyuncu karakterini yazar veya yapay zekânın oluşturduğu karakteri düzenler. Birlikte oynamak için aynı yerel ağdaki arkadaşlarını davet et.
+Write what your character attempts. AI continues from the action and setting. Pick up your story later from the library.	Karakterinin ne yapmaya çalıştığını yaz. Yapay zekâ eyleme ve dünyaya göre hikâyeyi sürdürür. Daha sonra kütüphaneden devam edebilirsin.

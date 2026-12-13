@@ -1,0 +1,367 @@
+01 Shared world   /   02 Your characters   /   03 Play	01 세계   /   02 캐릭터   /   03 플레이
+A conclusion is available. Keep acting, or ask the host to open an ending vote.	결말로 진행할 수 있습니다. 계속 행동하거나 호스트에게 종료 투표를 요청하세요.
+A new setting and opening	새 배경과 도입부
+AI builds daily life, history, rules, relationships and an actionable opening, combining fresh ideas and avoiding recent worlds.	AI가 생활, 역사, 규칙, 관계와 행동 가능한 도입부를 만듭니다. 새로운 아이디어를 조합하고 최근 세계와의 중복을 피합니다.
+API base URL	API 기본 URL
+API key (if required)	API 키(필요한 경우)
+Accepted. Waiting for other players.	접수되었습니다. 다른 플레이어를 기다립니다.
+Access the save folder or schedule a move on the next launch.	저장 폴더를 열거나 다음 실행 시 이동을 예약합니다.
+Action accepted. Waiting for the next passage.	행동이 접수되었습니다. 다음 내용을 기다립니다.
+Action resolution	행동 판정
+Add a model connection	모델 연결 추가
+Adjust interface density and story typography.	인터페이스 밀도와 본문 배치를 조정합니다.
+Advancing the story…	이야기 진행 중…
+Age	나이
+Agree	동의
+Agree and join	동의 후 참가
+All	전체
+All models	모든 모델
+App	앱
+Appearance	모양
+Applies to navigation, buttons, and status labels.	탐색, 버튼과 상태 표시에 적용됩니다.
+Archive	보관
+Archived	보관됨
+At least two players must join, and everyone at the table must confirm a character.	최소 두 명이 참가하고 모두 캐릭터를 확정해야 합니다.
+Authentication failed. Check your API key and model access.	인증 실패. API 키와 모델 접근 권한을 확인하세요.
+Available	이용 가능
+Back to library	서재로 돌아가기
+Back to story	이야기로 돌아가기
+Background and reason for being here	배경과 이곳에 온 이유
+Begin a story	이야기 시작
+Begin the story	이야기 시작
+Branching script	분기 시나리오
+By joining you allow this model to process actions, characters, history, world and director facts, and the host to reuse shared public material.	참가하면 모델이 행동, 캐릭터, 기록, 세계와 진행 정보를 처리하고 호스트가 공유 공개 자료를 재사용하는 데 동의합니다.
+By title	제목순
+Cached tokens	캐시 토큰
+Call details	호출 세부정보
+Calls	호출
+Cancel move	이동 취소
+Changes the size of story and replay text.	이야기와 다시 보기의 글자 크기를 바꿉니다.
+Character details	캐릭터 정보
+Character ready	캐릭터 준비 완료
+Check the entered details and try again.	입력 내용을 확인하고 다시 시도하세요.
+Checking your intent…	행동 의도 확인 중…
+Choose a TXT / Markdown file	TXT / Markdown 선택
+Choose how stories are sorted when the library opens.	서재를 열 때의 정렬 방식입니다.
+Choose location	위치 선택
+Choose the app language and how to follow the story.	표시 언어와 읽기 방식을 설정합니다.
+Choose what the library shows up front.	서재에 먼저 표시할 항목을 선택합니다.
+Clear search	검색 지우기
+Clear search and filters	검색 및 필터 지우기
+Close submissions	행동 접수 마감
+Cloud	클라우드
+Cloud providers	클라우드 제공업체
+Co-create	공동 창작
+Collapse	접기
+Comfortable	여유롭게
+Compact	조밀하게
+Completed	완료
+Confirm character	캐릭터 확정
+Connect a model in Settings. Legacy offline samples are disabled; start a new story with a saved world.	설정에서 모델을 연결하세요. 이전 오프라인 샘플은 비활성화되었습니다. 저장한 세계로 새 이야기를 시작하세요.
+Connect a model to create and play. You can preview presets or prepare your own setting first.	창작과 플레이에는 모델 연결이 필요합니다. 먼저 기본 세계를 보거나 배경을 준비할 수 있습니다.
+Connect an AI model	AI 모델 연결
+Connect to a local network to invite players.	플레이어 초대를 위해 로컬 네트워크에 연결하세요.
+Connection lost. Waiting to reconnect.	연결이 끊겼습니다. 다시 연결을 기다립니다.
+Connection saved for new stories	새 이야기 연결 저장됨
+Connection verified	연결 확인 완료
+Continuation	후속 이야기
+Continue	계속
+Continue playing	계속 플레이
+Continue to lobby	준비 화면으로
+Copy invitation	초대 복사
+Copy path	경로 복사
+Could not connect. Check the URL and network, and start the local server if applicable.	연결할 수 없습니다. URL과 네트워크를 확인하고 로컬 서버를 실행하세요.
+Could not load the draft.	초안을 불러오지 못했습니다.
+Could not read generation status. Reopen the world library.	생성 상태를 읽지 못했습니다. 세계 보관함을 다시 여세요.
+Couldn't open the folder. Copy the path to access it.	폴더를 열 수 없습니다. 경로를 복사해 여세요.
+Create with AI	AI 창작
+Create world and continue	세계 생성 후 계속
+Create your character	내 캐릭터 만들기
+Creating character	캐릭터 생성 중
+Creating the world	세계 생성 중
+Creating world…	세계 생성 중…
+Current saves	현재 저장 데이터
+Custom	사용자 지정
+Custom OpenAI-compatible endpoint	OpenAI 호환 엔드포인트
+Data	데이터
+Data folder	데이터 폴더
+Data folder path copied	데이터 경로 복사됨
+Default for new stories	새 이야기 기본 모델
+Default model switched	기본 모델 변경됨
+Default player count	기본 플레이어 수
+Default sort order	기본 정렬
+Default story language	기본 이야기 언어
+Default turn time	기본 행동 시간
+Describe the place, daily life, rules, history and starting situation. Saved worlds can be reused.	장소, 일상, 규칙, 역사와 시작 상황을 설명하세요. 저장한 세계는 다시 사용할 수 있습니다.
+Desktop layout	데스크톱 레이아웃
+Drafting character…	캐릭터 초안 작성 중…
+Earlier passages are temporarily unavailable.	이전 내용을 일시적으로 불러올 수 없습니다.
+Ending	결말
+Ending generation	결말 생성
+Ending vote	종료 투표
+Endpoint or model not found. Check the base URL, API type and model ID.	엔드포인트 또는 모델이 없습니다. URL, API 유형과 모델 ID를 확인하세요.
+Epilogue	종장
+Equipment	장비
+Existing stories keep the model they started with.	기존 이야기는 시작할 때의 모델을 유지합니다.
+Focus reading	집중 읽기
+Follow new passages	새 내용 따라가기
+Gender	성별
+General	일반
+Generate a world	세계 생성
+Generate draft	초안 생성
+Generated story	생성된 이야기
+Hesitate	잠시 망설이기
+Hide key	키 숨기기
+Host	호스트
+Import TXT / MD	TXT / MD 가져오기
+Import a file	파일 가져오기
+In	입력
+In lobby	대기 중
+In progress	진행 중
+Input tokens	입력 토큰
+Inspect recorded model calls and token usage.	기록된 호출과 토큰 사용량을 확인합니다.
+Interface density	인터페이스 밀도
+Interface language	인터페이스 언어
+Invitation copied. Friends can paste it in Join room and create their own characters.	초대를 복사했습니다. 친구가 방 참가에 붙여넣고 캐릭터를 만들 수 있습니다.
+Invitation from host	호스트의 초대
+Join a LAN room	LAN 방 참가
+Join room	방 참가
+Keep draft	초안 유지
+Keep playing	계속 플레이
+Language	언어
+Last opened	마지막 열람
+Latest	최신으로
+Library	서재
+Library preferences	서재 환경설정
+Line spacing	줄 간격
+Load earlier passages	이전 내용 불러오기
+Loading…	불러오는 중…
+Lobby	대기실
+Local	로컬
+Local servers	로컬 서버
+Manage providers, endpoints, and the default for new stories.	제공업체, 엔드포인트와 기본 모델을 관리합니다.
+Match the interface	인터페이스와 동일
+Model ID	모델 ID
+Model connections	모델 연결
+Model gateways	모델 게이트웨이
+Model settings	모델 설정
+Models & services	모델 및 서비스
+Move saves	저장 위치 이동
+Multiplayer	여럿이
+Multiplayer story · Before play	함께 하는 이야기 · 시작 전
+My stories	내 이야기
+Name	이름
+Narrow	좁게
+Network address for invitations	초대용 네트워크 주소
+New stories	새 이야기
+New story	새 이야기
+Next, each player writes or generates their own character.	다음으로 각 플레이어가 자신의 캐릭터를 작성하거나 생성합니다.
+Nickname	닉네임
+No archived worlds.	보관된 세계가 없습니다.
+No external story calls recorded.	외부 모델 호출 기록이 없습니다.
+No matching settings	일치하는 설정 없음
+No matching worlds in this language. Import, write or create one with AI.	이 언어에 맞는 세계가 없습니다. 가져오기, 직접 작성 또는 AI 창작을 이용하세요.
+No model connected	연결된 모델 없음
+No stories match this search.	검색에 맞는 이야기가 없습니다.
+No worlds in this language yet.	이 언어의 세계가 아직 없습니다.
+Offline	오프라인
+On next launch, DeepFantasy copies and checks your saves before switching folders.	다음 실행 시 저장 데이터를 복사하고 검사한 후 폴더를 바꿉니다.
+Open folder	폴더 열기
+Open setup for The Last Crossing from the library.	서재에서 기본 이야기 설정을 엽니다.
+Open story	이야기 열기
+Opening	도입부
+Out	출력
+Output tokens	출력 토큰
+Overview	개요
+Paused	일시 중지
+Pending move to 	이동 예정 위치: 
+Personal cache, possibly incomplete	개인 캐시, 일부 누락 가능
+Play setup	플레이 설정
+Play solo or host a room on your local network.	혼자 플레이하거나 로컬 네트워크 방을 여세요.
+Players	플레이어
+Players at the table	참가 플레이어
+Prefills how long players have to submit an action.	행동 제출 제한 시간의 기본값입니다.
+Prepare	준비
+Preselects solo or a multiplayer room.	혼자 또는 다중 플레이어 방의 기본값입니다.
+Preset world	기본 제공 세계
+Presets and your collection	기본 세계와 내 모음
+Preview room	방 확인
+Prologue	서막
+Propose ending	결말 제안
+Provider rate limit or quota reached. Retry later.	호출 빈도 또는 할당량 한도입니다. 나중에 다시 시도하세요.
+Random character with AI	AI 무작위 캐릭터
+Read background	배경 전체 읽기
+Reading behavior	읽기 동작
+Recently opened	최근 연 순
+Reconnect	다시 연결
+Reconnect to host	호스트에 다시 연결
+Refresh	새로 고침
+Refresh addresses	주소 새로 고침
+Reload draft	초안 다시 불러오기
+Replace your character draft?	캐릭터 초안을 바꿀까요?
+Replay & export	다시 보기 및 내보내기
+Resolving actions…	행동 판정 중…
+Restore	복원
+Retry	재시도
+Retry this turn	이 턴 재시도
+Return to play	플레이로 돌아가기
+Round {round}	{round}턴
+Save a shared setting and opening. Each new story in a world can have a different cast.	공유 배경과 도입부를 저장합니다. 같은 세계에서도 이야기마다 다른 캐릭터로 플레이할 수 있습니다.
+Save world	세계 저장
+Saved	저장됨
+Saved worlds	저장한 세계
+Scroll to a new passage when you are near the bottom.	아래쪽에 있을 때 새 내용으로 이동합니다.
+Search settings	설정 검색
+Search stories by title	제목으로 검색
+Search worlds	세계 검색
+Sets spacing between lines of story text.	이야기 본문의 줄 간격을 설정합니다.
+Sets spacing in lists, forms, and navigation.	목록, 양식과 탐색의 간격을 설정합니다.
+Sets the narrative language and available worlds.	이야기 언어와 사용 가능한 세계를 설정합니다.
+Setting	세계 배경
+Settings	설정
+Settings search	설정 검색
+Shared world	공유 세계
+Show continue playing	계속 플레이 표시
+Show key	키 표시
+Show starter story	기본 이야기 표시
+Show the last playable story opened on this device.	이 기기에서 마지막으로 연 플레이 가능한 이야기를 표시합니다.
+Solo	혼자
+Solo story · Before play	혼자 하는 이야기 · 시작 전
+Standard	표준
+Start a story here	이 세계에서 시작
+Start with your idea	내 아이디어로 시작
+Storage	저장소
+Storage location	저장 위치
+Stories	이야기
+Stories you create or join will be here when you return.	만들거나 참가한 이야기는 이곳에서 다시 열 수 있습니다.
+Story	이야기
+Story actions	이야기 작업
+Story and replay	이야기 및 다시 보기
+Story defaults	이야기 기본값
+Story language	이야기 언어
+Story library	이야기 서재
+Story mode	이야기 모드
+Story progression	이야기 진행
+Story replay	이야기 다시 보기
+Submissions for this round are closed.	이번 턴 접수가 마감되었습니다.
+Submissions have closed. Your draft is retained.	접수가 마감되었습니다. 초안은 보관됩니다.
+Submit action	행동 제출
+Submitted	제출됨
+Switch saved model	저장된 모델 전환
+Test connection	연결 테스트
+Text size	글자 크기
+The Last Crossing	폐관 전 뒤바뀐 상자
+The last move failed. Your original saves are open.	이동에 실패하여 원래 데이터를 사용합니다.
+The model did not complete its response. Retry the request.	응답이 완료되지 않았습니다. 다시 요청하세요.
+The model did not return the expected JSON.	응답이 필요한 JSON 형식이 아닙니다.
+The model reached its output limit. Retry the request.	출력 한도에 도달했습니다. 다시 요청하세요.
+The model repeated an existing world. Generate it again.	기존 세계가 반복되었습니다. 다시 생성하세요.
+The model returned no text.	모델이 텍스트를 반환하지 않았습니다.
+The model service is unavailable.	모델 서비스를 사용할 수 없습니다.
+The model service rejected this request.	모델 서비스가 요청을 거부했습니다.
+The new draft will replace the name, background and traits when it is ready.	완성된 새 초안이 이름, 배경과 성격을 대체합니다.
+The provider declined billing. Check account credit or quota.	요금 요청이 거부되었습니다. 잔액과 할당량을 확인하세요.
+The room is full or play has started.	방이 가득 찼거나 이미 시작되었습니다.
+The scene has changed. Check the current round.	상황이 바뀌었습니다. 현재 턴을 확인하세요.
+The world background is too short. Generate it again.	세계 배경이 너무 짧습니다. 다시 생성하세요.
+These values prefill new stories. You can change them before creating a room.	새 이야기에 적용할 기본값입니다. 방 생성 전에 변경할 수 있습니다.
+This setting exceeds 12 KB. Shorten it to save.	배경이 12KB를 초과했습니다. 줄인 후 저장하세요.
+This story is paused.	이야기가 일시 중지되었습니다.
+This turn could not be processed.	이번 턴을 처리하지 못했습니다.
+This turn exceeded the request's context limit.	이번 턴의 정보가 문맥 한도를 초과했습니다.
+Traits (optional, comma-separated)	성격(선택, 쉼표로 구분)
+Try the starter story	기본 이야기 체험
+Try “language”, “model”, or “storage”.	언어, 모델 또는 저장소를 검색하세요.
+Turn time in seconds (blank for unlimited)	행동 시간(초, 비우면 무제한)
+Unlimited	무제한
+Usage	사용량
+Use a valid HTTPS base URL. Loopback HTTP is allowed for local servers.	유효한 HTTPS URL을 입력하세요. 로컬 서버는 루프백 HTTP를 사용할 수 있습니다.
+Use the host’s invitation on the same local network.	같은 로컬 네트워크에서 호스트의 초대를 사용하세요.
+Used for narration, characters, and worlds.	이야기, 캐릭터와 세계에 사용합니다.
+Verification sends one sample input. Use a model with JSON output, and tool calling for multiplayer conflicts.	검증은 테스트 입력 하나를 전송합니다. JSON 출력과 다중 플레이어 충돌용 도구 호출이 필요합니다.
+Verify and set as default	확인 후 기본으로 설정
+Waiting for actions…	행동을 기다리는 중…
+What do you do?	무엇을 할까요?
+What will you do?	어떻게 할까요?
+Wide	넓게
+World background	세계 배경
+World generation failed. Try again.	세계 생성에 실패했습니다. 다시 시도하세요.
+World library	세계 보관함
+World saved.	세계를 저장했습니다.
+World saved. You can now start a story here.	세계를 저장했습니다. 이제 이야기를 시작할 수 있습니다.
+World title	세계 이름
+Worlds	세계
+Write a setting	배경 쓰기
+Write or import	작성 또는 가져오기
+Use a name from the world to play that person, create someone new, or ask AI for a draft.	세계에 등장한 이름을 쓰면 그 인물을 맡습니다. 직접 새로 만들거나 AI에 초안을 요청할 수도 있습니다.
+Actions, thoughts or “spoken words”	행동, 생각 또는 “대사”
+Another player has claimed this character. Choose a different name.	다른 플레이어가 이미 선택한 인물입니다. 다른 이름을 선택하세요.
+Write who you are in this world, or generate a draft and make it your own.	이 세계에서의 정체성을 쓰거나 초안을 생성해 수정하세요.
+Write your own	직접 쓰기
+Writing the continuation…	후속 이야기 작성 중…
+Writing the ending…	결말 작성 중…
+Writing the setting and opening. The world will appear here when ready.	배경과 도입부를 쓰는 중입니다. 완료되면 이곳에 표시됩니다.
+Your action	내 행동
+Your character	내 캐릭터
+Your identity has no access to this action.	이 작업에 대한 권한이 없습니다.
+Your library is empty	서재가 비어 있습니다
+You’re offline. Your draft is saved on this device.	오프라인입니다. 초안은 이 기기에 저장됩니다.
+You’re ready. The host will start the story.	준비되었습니다. 호스트가 이야기를 시작합니다.
+{count} open seats	빈자리 {count}개
+{count} players	{count}명
+{count} ready	{count}명 준비됨
+{count} seconds	{count}초
+{count} stories	이야기 {count}개
+{count}s left	{count}초 남음
+{stage} failed. Retrying shortly…	{stage} 실패. 곧 다시 시도합니다…
+{stage} failed. {reason} Your submitted action is saved.	{stage} 실패. {reason} 제출한 행동은 저장되어 있습니다.
+Random	무작위
+Modern life	현대 생활
+Relationships and growth	관계와 성장
+Travel and adventure	여행과 모험
+Fantasy and myth	판타지와 신화
+Eastern fantasy and wuxia	동양 판타지와 무협
+Science fiction and the future	SF와 미래
+Mystery and deduction	미스터리와 추리
+History and alternate history	역사와 대체 역사
+Management and building	경영과 건설
+Disaster and survival	재난과 생존
+Thriller and horror	스릴러와 공포
+Surrealism and fables	초현실과 우화
+Warm and comforting	따뜻하고 위로가 되는
+Light and humorous	가볍고 유쾌한
+Romantic and lyrical	낭만적이고 서정적인
+Wondrous and dreamlike	신비롭고 몽환적인
+Mysterious and suspenseful	비밀스럽고 궁금증을 자아내는
+Tense and thrilling	긴장감 넘치고 짜릿한
+Bold and uplifting	열정적이고 힘을 주는
+Eerie and frightening	으스스하고 무서운
+Story type	이야기 유형
+Story mood	이야기 분위기
+Creative preferences	창작 취향
+Extra ideas (optional)	추가 아이디어(선택)
+Generate world	세계 생성
+Preview and edit	미리보기 및 편집
+Return to preview	미리보기로 돌아가기
+Story opening	이야기 도입부
+The opening exceeds 2,600 characters. Shorten it to save.	도입부가 2,600자를 초과합니다. 줄인 후 저장하세요.
+Regenerate with the same preferences	같은 설정으로 다시 생성
+Adjust preferences	창작 취향 수정
+Writing the setting and opening…	세계 배경과 도입부 생성 중…
+Could not read generation status. Generate again.	생성 상태를 확인하지 못했습니다. 다시 생성하세요.
+Settings saved in your world library	세계 라이브러리에 저장된 배경
+Shared world → Your characters → Play	세계 → 캐릭터 → 플레이
+Back to worlds	세계 라이브러리로 돌아가기
+Help	도움말
+Getting started guide	시작 안내
+View guide	안내 보기
+Prepare your world	이야기 세계 준비하기
+Move the story forward	행동으로 이야기 진행하기
+Skip	건너뛰기
+Back	이전
+Next	다음
+Get started	시작하기
+In Settings, open Model connections, choose a provider, and verify the connection. Your model creates worlds and continues stories.	설정의 모델 연결에서 제공업체를 고르고 연결을 확인하세요. 연결한 모델이 세계를 만들고 이야기를 이어갑니다.
+Start a new story with AI, import a file, write a setting, or choose a saved world. Review and edit an AI-generated setting and opening before continuing.	이야기를 시작할 때 AI로 세계를 만들거나 파일을 가져오고, 직접 쓰거나 저장된 세계를 선택하세요. AI가 생성한 배경과 도입부는 진행 전에 수정할 수 있습니다.
+In the lobby, each player writes a character or edits one generated with AI. For multiplayer, invite friends on the same local network.	대기실에서 각 플레이어가 캐릭터를 직접 쓰거나 AI 초안을 편집합니다. 멀티플레이에서는 같은 로컬 네트워크의 친구를 초대하세요.
+Write what your character attempts. AI continues from the action and setting. Pick up your story later from the library.	캐릭터가 무엇을 시도하는지 적으세요. AI가 행동과 배경을 바탕으로 이야기를 이어갑니다. 나중에 서재에서 이어 할 수 있습니다.

@@ -1,0 +1,2 @@
+a30805955b8a84a26f6dba17e698e8efe1f51f5f5cba9d226ac90ca97e38e5d4  DeepFantasy-0.0.1.msi
+92e2af39ea0315e18f86c1abc48d88c158508e9fecb63cf1ae6d41e32dd9eb8a  DeepFantasy-0.0.1-debug.apk

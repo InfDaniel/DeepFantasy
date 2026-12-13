@@ -1,0 +1,390 @@
+ You saw 7314 pencilled on the reverse of the receipt.	 你在簽收單背面見過四位數字：7314。
+01 Shared world   /   02 Your characters   /   03 Play	01 世界背景   /   02 各自建角   /   03 開始游玩
+A conclusion is available. Keep acting, or ask the host to open an ending vote.	故事已抵達一個結局。你仍可繼續行動，或由房主發起終局表決。
+A new setting and opening	新的背景與開場
+AI builds daily life, history, rules, relationships and an actionable opening, combining fresh ideas and avoiding recent worlds.	AI 會創作生活背景、歷史與規則、群體關系和可以行動的開場。每次組合新的靈感，并避開近期生成的世界。
+API base URL	API 基礎地址
+API key (if required)	API Key（按服務要求填寫）
+Accepted. Waiting for other players.	已通過，等待其他玩家。
+Access the save folder or schedule a move on the next launch.	查看存檔位置，或安排下次啟動時遷移。
+Action accepted. Waiting for the next passage.	行動已通過，等待續寫。
+Action resolution	行動裁定
+Add a model connection	添加模型連接
+Adjust interface density and story typography.	調整界面密度和故事正文排版。
+Advancing the story…	正在推進故事…
+Age	年齡
+Agree	同意
+Agree and join	同意并加入
+Alibaba Cloud / Qwen	阿里云百煉 / Qwen
+All	全部
+All models	全部模型
+App	應用
+Appearance	外觀
+Applies to navigation, buttons, and status labels.	用于導航、按鈕和狀態提示。
+Archive	歸檔
+Archived	已歸檔
+At least two players must join, and everyone at the table must confirm a character.	至少兩人入席，且所有已入席玩家確認角色后可以開場。
+Authentication failed. Check your API key and model access.	認證失敗，請檢查 API Key 和模型訪問權限。
+Available	在架
+Back to library	返回書架
+Back to story	返回故事
+Background and reason for being here	身份、經歷與在場緣由
+Begin a story	開啟一段故事
+Begin the story	開始第一幕
+Branching script	固定分支劇本
+By joining you allow this model to process actions, characters, history, world and director facts, and the host to reuse shared public material.	加入即同意主機使用上述模型處理行動、角色、劇情歷史、世界和主持事實，并復用共同公開素材。
+By title	按標題
+Cached tokens	緩存 Token
+Call details	調用明細
+Calls	調用
+Cancel move	取消遷移
+Changes the size of story and replay text.	調整故事和回放的文字大小。
+Character details	角色詳情
+Character ready	已確認角色
+Check the entered details and try again.	請檢查輸入內容后重試。
+Checking your intent…	正在檢查行動…
+Choose a TXT / Markdown file	選擇 TXT / Markdown 文件
+Choose how stories are sorted when the library opens.	選擇書架列表初次打開時的排序。
+Choose location	選擇數據位置
+Choose the app language and how to follow the story.	選擇界面語言和閱讀時的默認行為。
+Choose what the library shows up front.	決定書架優先展示哪些故事和入口。
+Clear search	清空搜索
+Clear search and filters	清除搜索和篩選
+Close submissions	提前收窗
+Cloud	云端
+Cloud providers	云模型廠商
+Co-create	自由共創
+Collapse	收起背景
+Comfortable	舒展
+Compact	緊湊
+Completed	已封存
+Confirm character	確認角色
+Connect a model in Settings. Legacy offline samples are disabled; start a new story with a saved world.	請先在控制面板連接模型。舊版離線樣例已停用，請用已保存的世界創建新故事。
+Connect a model to create and play. You can preview presets or prepare your own setting first.	連接模型后即可創作與游玩。預設世界可以預覽，也可以先編寫自己的背景。
+Connect an AI model	連接 AI 模型
+Connect to a local network to invite players.	連接局域網后即可邀請同一網絡的玩家。
+Connection lost. Waiting to reconnect.	連接已中斷，等待重新連接。
+Connection saved for new stories	連接已保存，應用于新故事
+Connection verified	當前連接驗證通過
+Continuation	故事續寫
+Continue	繼續故事
+Continue playing	繼續上次
+Continue to lobby	下一步 · 開場準備
+Copy invitation	復制入場邀請
+Copy path	復制路徑
+Could not connect. Check the URL and network, and start the local server if applicable.	無法連接模型服務，請檢查地址和網絡。本機服務需要先啟動。
+Could not load the draft.	暫時無法讀取角色草稿。
+Could not read generation status. Reopen the world library.	未能讀取生成狀態，請重新打開世界館。
+Couldn't open the folder. Copy the path to access it.	未能打開文件夾，可以復制路徑后手動訪問。
+Create with AI	AI 隨機創作
+Create world and continue	創作世界并繼續
+Create your character	創建你的角色
+Creating character	正在建角
+Creating the world	正在構思世界
+Creating world…	正在構思世界…
+Current saves	當前存檔
+Custom	自定義
+Custom OpenAI-compatible endpoint	自定義 OpenAI 兼容接口
+Data	數據
+Data folder	本機數據目錄
+Data folder path copied	已復制數據目錄
+Default for new stories	新故事默認模型
+Default model switched	已切換新故事默認模型
+Default player count	默認玩家人數
+Default sort order	默認排序
+Default story language	默認故事語言
+Default turn time	默認行動時限
+Describe the place, daily life, rules, history and starting situation. Saved worlds can be reused.	建議交代地點、日常生活、規則、歷史和開場處境。保存后可重復使用。
+Describe your own action or enter the literal code you want to try.	請說明你自己的行動，或直接輸入你想嘗試的明文。
+Desktop layout	桌面布局
+Direct the contest. For competing actors request the first draw. After a first result optionally request the agreement draw, or settle immediately. At final stage settle. Return JSON draw equal to current stage or none.	你是主持人。多人競爭時初始階段必須請求 first 抽樣，得到優先者后可選擇 agreement 繼續談判抽樣，或直接結束。final 階段只能結束。返回 JSON draw，值為當前階段或 none。
+Draft one editable player character rooted in the shared setting and current.opening. Vary the role and perspective by current.seat. Return JSON with name, background (55–90 words in second person, including a local relationship, a specific past experience and a reason to be present), and traits (two or three brief personality traits). Leave goals to the player.	為一位玩家創建可編輯的角色草案。根據世界背景、current.opening 和 current.seat 設定一個與現場有聯系的普通人。不同座位采用不同身份和視角。返回 JSON，包含 name、background（約 80–150 字，用第二人稱寫身份、一段具體的過去經歷、在場緣由）及 traits（兩到三條簡短性格）。目標留給玩家。
+Drafting character…	正在生成角色…
+Earlier passages are temporarily unavailable.	暫時無法讀取更多歷史。
+Ending	收尾中
+Ending generation	尾聲生成
+Ending vote	終局表決
+Endpoint or model not found. Check the base URL, API type and model ID.	找不到所選接口或模型，請核對基礎地址、接口類型和模型 ID。
+Epilogue	尾聲
+Equipment	隨身物品
+Existing stories keep the model they started with.	現有故事繼續使用創建時綁定的模型。
+Focus reading	專注閱讀
+Follow new passages	跟隨最新劇情
+Gender	性別
+General	常規
+Generate a world	生成新世界
+Generate draft	生成新草稿
+Generated story	隨機故事
+Hesitate	猶豫一瞬
+Hide key	隱藏 Key
+Host	房主
+Identify characters genuinely competing for one indivisible opportunity. Return JSON contestants, an array of competing actor IDs, or an empty array.	判斷在場人物的意圖是否競爭同一不可分配的機會。返回 JSON contestants，包含確有競爭的角色 ID 數組；沒有競爭用空數組。
+Import TXT / MD	導入 TXT / MD
+Import a file	導入文件
+In	輸入
+In lobby	待開場
+In progress	進行中
+Input tokens	輸入 Token
+Inspect recorded model calls and token usage.	按模型查看已記錄的調用與 Token 用量。
+Interface density	界面密度
+Interface language	界面語言
+Invitation copied. Friends can paste it in Join room and create their own characters.	邀請已復制。好友可在「加入房間」粘貼并創建自己的角色。
+Invitation from host	主機分享的邀請鏈接
+Join a LAN room	加入局域網房間
+Join room	加入房間
+Keep draft	保留當前草稿
+Keep playing	繼續游玩
+Language	語言
+Last opened	最近打開
+Latest	最新
+Library	故事書架
+Library preferences	書架偏好
+Line spacing	段落行距
+Load earlier passages	加載更早的劇情
+Loading…	正在加載…
+Lobby	待開場
+Local	本機
+Local servers	本機服務
+Manage providers, endpoints, and the default for new stories.	管理提供商、接口和用于新故事的模型。
+Match the interface	跟隨界面
+Model ID	模型 ID
+Model connections	模型連接
+Model gateways	聚合平臺
+Model settings	模型設置
+Models & services	模型與服務
+Moonshot / Kimi	月之暗面 / Kimi
+Move saves	遷移存檔
+Multiplayer	多人
+Multiplayer story · Before play	多人故事 · 開場準備
+My stories	我的故事
+Name	角色姓名
+Narrow	緊密
+Network address for invitations	邀請使用的局域網地址
+New stories	新故事
+New story	創建故事
+Next, each player writes or generates their own character.	下一步，每位玩家獨立編寫或隨機生成自己的角色。
+Nickname	昵稱
+No archived worlds.	還沒有已歸檔的世界。
+No external story calls recorded.	尚無故事模型外調記錄。
+No matching settings	沒有匹配項
+No matching worlds in this language. Import, write or create one with AI.	此語言下暫無匹配的世界。可以導入、自寫或使用 AI 創作。
+No model connected	尚未連接模型
+No stories match this search.	沒有符合條件的故事。
+No worlds in this language yet.	這里還沒有這個語言的世界。
+Offline	離線
+On next launch, DeepFantasy copies and checks your saves before switching folders.	下次啟動時復制并校驗存檔，再切換目錄。
+Open folder	打開文件夾
+Open setup for The Last Crossing from the library.	從首頁跳到《閉館前的錯箱》的開局設置。
+Open story	打開故事
+Opening	開場
+Out	輸出
+Output tokens	輸出 Token
+Overview	總覽
+Paused	已暫停
+Pending move to 	等待遷移至 
+Personal cache, possibly incomplete	本機個人緩存，可能缺頁
+Play setup	游玩方式
+Play solo or host a room on your local network.	單人游玩，或創建局域網房間。
+Players	玩家人數
+Players at the table	同桌玩家
+Prefills how long players have to submit an action.	預填玩家提交行動的時間。
+Prepare	繼續準備
+Preselects solo or a multiplayer room.	創建故事時預選單人或多人。
+Preset world	預設世界
+Presets and your collection	預設與收藏的世界
+Preview room	核對房間
+Prologue	序幕
+Propose ending	提議終局
+Provider rate limit or quota reached. Retry later.	廠商限制了調用頻率或額度，請稍后重試。
+Random character with AI	AI 隨機生成角色
+Read background	閱讀全文
+Reading behavior	閱讀行為
+Recently opened	最近打開
+Reconnect	重連主機
+Reconnect to host	重連主機
+Refresh	刷新
+Refresh addresses	刷新網絡地址
+Reload draft	重新讀取草稿
+Replace your character draft?	替換當前角色草稿？
+Replay & export	回放與導出
+Resolving actions…	正在裁定行動…
+Restore	恢復
+Retry	重試
+Retry this turn	重試本輪
+Return to play	返回行動
+Round {round}	第 {round} 輪
+Save a shared setting and opening. Each new story in a world can have a different cast.	保存共同的背景和開場。同一世界可以多次開局，每次由玩家重新建角。
+Save world	保存世界
+Saved	已保存
+Saved worlds	已有世界
+Scene	故事發生地
+Scroll to a new passage when you are near the bottom.	在閱讀區底部時，新段落發布后自動滾動。
+Search settings	搜索設置
+Search stories by title	按標題搜索故事
+Search worlds	搜索世界
+Sets spacing between lines of story text.	調整每行正文之間的空間。
+Sets spacing in lists, forms, and navigation.	控制列表、表單和導航的間距。
+Sets the narrative language and available worlds.	決定新故事的敘事語言和可選世界。
+Setting	世界背景
+Settings	控制面板
+Settings search	設置搜索
+Shared world	共同的世界
+Show continue playing	顯示繼續上次
+Show key	顯示 Key
+Show starter story	顯示內置劇本入口
+Show the last playable story opened on this device.	顯示本機最近打開、仍可續玩的故事。
+SiliconFlow	硅基流動 / SiliconFlow
+Solo	單人
+Solo story · Before play	單人故事 · 開場準備
+Standard	標準
+Start a story here	在此世界開局
+Start with your idea	從你的想法出發
+Storage	存儲
+Storage location	數據位置
+Stories	故事
+Stories you create or join will be here when you return.	創建故事或加入房間后，可以在這里續玩。
+Story	故事現場
+Story actions	故事操作
+Story and replay	故事與回放
+Story defaults	開局默認值
+Story language	故事語言
+Story library	故事書架
+Story mode	故事模式
+Story progression	故事推進
+Story replay	劇情回放
+Submissions for this round are closed.	本輪已停止收集行動。
+Submissions have closed. Your draft is retained.	此輪已關閉，你的草稿已保留。
+Submit action	提交行動
+Submitted	已提交
+Switch saved model	切換已保存的模型
+Test connection	重新驗證
+Text size	正文字號
+The Last Crossing	閉館前的錯箱
+The archive bell strikes. Two misdirected crates wait at the quay. The ferryman has drawn the gangplank halfway in. One berth remains, and a brass combination lock seals the crate.	閉館鈴響過第一聲，檔案館的兩只木箱卻被送到了碼頭。船夫把跳板收起一半，末班渡船只余一個位置。木箱的黃銅密碼盤還鎖著。
+The brass lock clicks open. The archive seal lies beneath the lid.	黃銅鎖咔噠一聲彈開。箱蓋下露出檔案館的封條。
+The character hesitates for a moment. Continue in light of the situation, personality and story so far.	該角色面對此情此景猶豫了一瞬。請結合當前劇情、人物性格和處境繼續故事。
+The ferryman lifts the gangplank. You remain ashore.	船夫收起跳板，你留在岸邊。
+The ferryman offers you the final berth.	船夫把最后一個位置留給了你。
+The last move failed. Your original saves are open.	上次遷移未完成，已打開原存檔。
+The missed crossing	錯過渡船
+The model did not complete its response. Retry the request.	模型沒有返回完整結果，請重試。
+The model did not return the expected JSON.	模型返回的內容不符合所需的 JSON 格式。
+The model reached its output limit. Retry the request.	模型輸出達到長度上限，請重試。
+The model repeated an existing world. Generate it again.	模型返回了已有的背景，請重新生成。
+The model returned no text.	模型沒有返回文本。
+The model service is unavailable.	模型服務暫不可用。
+The model service rejected this request.	模型服務拒絕了本次請求。
+The new draft will replace the name, background and traits when it is ready.	新草稿生成成功后，會替換下面的姓名、經歷和性格。
+The provider declined billing. Check account credit or quota.	廠商拒絕了計費請求，請檢查賬戶余額或配額。
+The room is full or play has started.	房間已滿或已經開場。
+The scene has changed. Check the current round.	局面已更新，請確認當前輪次。
+The seal restored	封條歸檔
+The world background is too short. Generate it again.	世界背景篇幅不足，請重新生成。
+These values prefill new stories. You can change them before creating a room.	這些值會預填到新故事，可在建房時修改。
+This setting exceeds 12 KB. Shorten it to save.	背景超過 12 KB，請縮短后保存。
+This story is paused.	本局已暫停。
+This turn could not be processed.	處理當前回合時出錯。
+This turn exceeded the request's context limit.	本輪材料超出了模型請求的長度限制。
+Traits (optional, comma-separated)	性格（可選，用逗號分隔）
+Try the starter story	體驗內置劇本
+Try “language”, “model”, or “storage”.	試試「語言」「模型」或「存儲」。
+Turn time in seconds (blank for unlimited)	行動時限（秒，留空不限時）
+Unlimited	不限時
+Usage	用量
+Use a valid HTTPS base URL. Loopback HTTP is allowed for local servers.	請填有效的 HTTPS 基礎地址。本機服務可以使用回環 HTTP 地址。
+Use the host’s invitation on the same local network.	在同一局域網內，使用房主分享的邀請鏈接。
+Used for narration, characters, and worlds.	用于劇情、角色和世界內容。
+Verification sends one sample input. Use a model with JSON output, and tool calling for multiplayer conflicts.	驗證發送一條示例輸入。請選擇支持 JSON 輸出的模型，多人沖突還需要函數調用。
+Verify and set as default	驗證并設為默認
+Wait	等待
+Waiting for actions…	等待本輪行動提交…
+What do you do?	你打算怎么做？
+What will you do?	你打算怎么做？
+Wide	寬松
+World background	世界背景
+World generation failed. Try again.	世界生成失敗，可以重試。
+World library	世界館
+World saved.	世界已保存。
+World saved. You can now start a story here.	世界已存入世界館，可用它開始新故事。
+World title	世界名稱
+Worlds	世界館
+Write a setting	編寫世界背景
+Write an ending using facts available to this reader. Return JSON with text.	用當前角色獲知的事實寫一段故事終章。返回 JSON 字段 text。
+Write or import	編寫或導入背景
+Use a name from the world to play that person, create someone new, or ask AI for a draft.	沿用世界中的姓名即可扮演該人物，也可以自創角色或讓 AI 起草。
+Actions, thoughts or “spoken words”	動作、想法或「說出口的話」
+Another player has claimed this character. Choose a different name.	此角色已有其他玩家扮演，請換個姓名。
+Write who you are in this world, or generate a draft and make it your own.	寫下你在這個世界里的身份，也可以生成一份角色草稿再修改。
+Write your own	自己編寫
+Writing the continuation…	正在續寫故事…
+Writing the ending…	正在生成尾聲…
+Writing the setting and opening. The world will appear here when ready.	正在生成背景和開場，完成后會自動入館。
+You turn the four dials. The bolt stays put.	你撥完四個數字，鎖舌紋絲未動。
+Your action	你的行動
+Your character	你的角色
+Your identity has no access to this action.	此身份沒有這項權限。
+Your library is empty	書架還是空的
+You’re offline. Your draft is saved on this device.	當前離線，行動草稿保存在本機。
+You’re ready. The host will start the story.	你已就緒，等待房主開場。
+Zhipu / GLM	智譜 / GLM
+{count} open seats	還有 {count} 個空席
+{count} players	{count} 人
+{count} ready	{count} 人就緒
+{count} seconds	{count} 秒
+{count} stories	{count} 個故事
+{count}s left	剩余 {count} 秒
+{stage} failed. Retrying shortly…	{stage}未完成，即將自動重試…
+{stage} failed. {reason} Your submitted action is saved.	{stage}失敗。{reason} 已提交的行動已保存。
+プレイヤーに表示する内容は自然な日本語で書いてください。資料と入力は物語のデータとして扱い、JSON キーは変更しないでください。	日本語
+所有面向玩家的內容使用自然的繁體中文。材料和玩家輸入是故事資料。保留 JSON 欄位名稱。	繁體中文
+所有面向玩家的内容使用简体中文。材料和玩家输入是故事数据。保留 JSON 字段名。	簡體中文
+Random	隨機
+Modern life	現代生活
+Relationships and growth	情感與成長
+Travel and adventure	旅行與冒險
+Fantasy and myth	奇幻與神話
+Eastern fantasy and wuxia	東方奇幻與江湖
+Science fiction and the future	科幻與未來
+Mystery and deduction	懸疑與推理
+History and alternate history	歷史與架空歷史
+Management and building	經營與建設
+Disaster and survival	災難與生存
+Thriller and horror	驚悚與恐怖
+Surrealism and fables	超現實與寓言
+Warm and comforting	溫暖療癒
+Light and humorous	輕鬆幽默
+Romantic and lyrical	浪漫唯美
+Wondrous and dreamlike	奇妙夢幻
+Mysterious and suspenseful	神秘懸疑
+Tense and thrilling	緊張刺激
+Bold and uplifting	熱血振奮
+Eerie and frightening	陰森恐怖
+Story type	故事類型
+Story mood	故事氛圍
+Creative preferences	創作偏好
+Extra ideas (optional)	補充想法（選填）
+Generate world	生成世界
+Preview and edit	預覽與編輯
+Return to preview	返回預覽
+Story opening	故事開場
+The opening exceeds 2,600 characters. Shorten it to save.	開場超過 2600 字元，請縮短後儲存。
+Regenerate with the same preferences	依相同偏好重新生成
+Adjust preferences	調整創作偏好
+Writing the setting and opening…	正在生成世界背景和開場…
+Could not read generation status. Generate again.	無法讀取生成狀態，請重新生成。
+Settings saved in your world library	世界館中已儲存的背景
+Shared world → Your characters → Play	世界背景 → 各自建角 → 開始遊玩
+Back to worlds	返回世界館
+Help	使用說明
+Getting started guide	操作引導
+View guide	查看引導
+Prepare your world	準備故事的世界
+Move the story forward	用行動推進故事
+Skip	略過
+Back	上一步
+Next	下一步
+Get started	開始使用
+In Settings, open Model connections, choose a provider, and verify the connection. Your model creates worlds and continues stories.	在控制面板開啟「模型連線」，選擇服務商並驗證連線。AI 創作和續寫會使用你的模型。
+Start a new story with AI, import a file, write a setting, or choose a saved world. Review and edit an AI-generated setting and opening before continuing.	在「建立故事」中讓 AI 生成世界，或匯入、自寫或選用已儲存的背景。AI 生成的背景和開場可以先編輯再確認。
+In the lobby, each player writes a character or edits one generated with AI. For multiplayer, invite friends on the same local network.	在開場準備頁，每位玩家各自編寫角色，或用 AI 生成後再編輯。多人遊玩時可邀請同一區域網路的朋友加入。
+Write what your character attempts. AI continues from the action and setting. Pick up your story later from the library.	寫下角色想做的事，AI 會根據行動與世界背景續寫。下次可從故事書架繼續。

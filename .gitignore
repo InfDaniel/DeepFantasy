@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.tools/
+**/build/
+local.properties
+/dist/*
+!/dist/DeepFantasy-0.0.1.msi
+!/dist/DeepFantasy-0.0.1-debug.apk
+!/dist/SHA256SUMS.txt
+*.jks
+*.keystore
+*.db*
+*.hprof
+.idea/

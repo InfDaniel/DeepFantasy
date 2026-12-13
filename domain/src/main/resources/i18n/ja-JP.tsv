@@ -1,0 +1,367 @@
+01 Shared world   /   02 Your characters   /   03 Play	01 世界   /   02 キャラクター   /   03 プレイ
+A conclusion is available. Keep acting, or ask the host to open an ending vote.	終幕に進めます。続けて行動するか、ホストに投票を依頼してください。
+A new setting and opening	新しい背景と導入
+AI builds daily life, history, rules, relationships and an actionable opening, combining fresh ideas and avoiding recent worlds.	AI が生活、歴史、規則、関係と行動可能な導入を創作します。新しい発想を組み合わせ、最近の世界との重複を避けます。
+API base URL	API ベース URL
+API key (if required)	API キー（必要な場合）
+Accepted. Waiting for other players.	受理しました。他のプレイヤーを待っています。
+Access the save folder or schedule a move on the next launch.	保存先を開くか、次回起動時の移動を設定します。
+Action accepted. Waiting for the next passage.	行動を受理しました。続きの文章を待っています。
+Action resolution	行動の判定
+Add a model connection	モデル接続を追加
+Adjust interface density and story typography.	表示密度と本文の組版を調整します。
+Advancing the story…	物語を進めています…
+Age	年齢
+Agree	同意
+Agree and join	同意して参加
+All	すべて
+All models	すべてのモデル
+App	アプリ
+Appearance	外観
+Applies to navigation, buttons, and status labels.	ナビゲーション、ボタンと状態表示に適用します。
+Archive	アーカイブ
+Archived	アーカイブ済み
+At least two players must join, and everyone at the table must confirm a character.	2人以上の参加と、参加者全員のキャラクター確定が必要です。
+Authentication failed. Check your API key and model access.	認証失敗。API キーとモデルの利用権限を確認してください。
+Available	利用可能
+Back to library	ライブラリに戻る
+Back to story	物語に戻る
+Background and reason for being here	経歴とこの場にいる理由
+Begin a story	物語を始める
+Begin the story	物語を開始
+Branching script	分岐シナリオ
+By joining you allow this model to process actions, characters, history, world and director facts, and the host to reuse shared public material.	参加すると、このモデルによる行動、人物、履歴、世界、進行情報の処理と、ホストによる公開共通素材の再利用に同意します。
+By title	タイトル順
+Cached tokens	キャッシュトークン
+Call details	呼び出し詳細
+Calls	呼び出し
+Cancel move	移動を取り消す
+Changes the size of story and replay text.	物語と再読の文字サイズを変更します。
+Character details	キャラクター詳細
+Character ready	キャラクター準備完了
+Check the entered details and try again.	入力を確認して再試行してください。
+Checking your intent…	行動意図を確認中…
+Choose a TXT / Markdown file	TXT / Markdown を選ぶ
+Choose how stories are sorted when the library opens.	ライブラリを開いた時の並び順です。
+Choose location	保存先を選択
+Choose the app language and how to follow the story.	表示言語と物語の読み方を設定します。
+Choose what the library shows up front.	ライブラリの優先表示を選びます。
+Clear search	検索をクリア
+Clear search and filters	検索と絞り込みをクリア
+Close submissions	行動の受付を締め切る
+Cloud	クラウド
+Cloud providers	クラウド提供元
+Co-create	共同創作
+Collapse	折りたたむ
+Comfortable	ゆったり
+Compact	コンパクト
+Completed	完了
+Confirm character	キャラクターを確定
+Connect a model in Settings. Legacy offline samples are disabled; start a new story with a saved world.	設定でモデルを接続してください。旧オフラインサンプルは廃止されました。保存済みの世界で新しい物語を始めてください。
+Connect a model to create and play. You can preview presets or prepare your own setting first.	創作とプレイにはモデル接続が必要です。先にプリセットの確認や背景の準備ができます。
+Connect an AI model	AI モデルに接続
+Connect to a local network to invite players.	招待するには LAN に接続してください。
+Connection lost. Waiting to reconnect.	切断されました。再接続を待っています。
+Connection saved for new stories	新規物語の接続を保存
+Connection verified	接続を確認しました
+Continuation	続き
+Continue	続ける
+Continue playing	前回の続き
+Continue to lobby	準備画面へ
+Copy invitation	招待をコピー
+Copy path	パスをコピー
+Could not connect. Check the URL and network, and start the local server if applicable.	接続できません。URL とネットワーク、ローカルサーバーの起動を確認してください。
+Could not load the draft.	草案を読み込めませんでした。
+Could not read generation status. Reopen the world library.	生成状況を取得できません。世界ライブラリを開き直してください。
+Couldn't open the folder. Copy the path to access it.	フォルダーを開けません。パスをコピーして開いてください。
+Create with AI	AI で創作
+Create world and continue	世界を創作して進む
+Create your character	キャラクター作成
+Creating character	キャラクター作成中
+Creating the world	世界を創作中
+Creating world…	世界を創作中…
+Current saves	現在の保存データ
+Custom	カスタム
+Custom OpenAI-compatible endpoint	OpenAI 互換接続先
+Data	データ
+Data folder	データフォルダー
+Data folder path copied	データパスをコピーしました
+Default for new stories	新しい物語のモデル
+Default model switched	既定のモデルを変更
+Default player count	既定の人数
+Default sort order	既定の並び順
+Default story language	既定の物語言語
+Default turn time	既定の行動時間
+Describe the place, daily life, rules, history and starting situation. Saved worlds can be reused.	場所、日常、規則、歴史と開始状況を書いてください。保存した世界は再利用できます。
+Desktop layout	デスクトップ表示
+Drafting character…	キャラクター草案を作成中…
+Earlier passages are temporarily unavailable.	以前の文章を一時的に取得できません。
+Ending	終幕
+Ending generation	終章生成
+Ending vote	終幕投票
+Endpoint or model not found. Check the base URL, API type and model ID.	接続先またはモデルが見つかりません。URL、API 種別とモデル ID を確認してください。
+Epilogue	終章
+Equipment	装備
+Existing stories keep the model they started with.	既存の物語は開始時のモデルを使用します。
+Focus reading	集中読書
+Follow new passages	新しい段落を追従
+Gender	性別
+General	一般
+Generate a world	世界を生成
+Generate draft	草案を生成
+Generated story	生成された物語
+Hesitate	少しためらう
+Hide key	キーを隠す
+Host	ホスト
+Import TXT / MD	TXT / MD を読み込む
+Import a file	ファイルを読み込む
+In	入力
+In lobby	準備中
+In progress	進行中
+Input tokens	入力トークン
+Inspect recorded model calls and token usage.	記録された呼び出しとトークン使用量を確認します。
+Interface density	表示密度
+Interface language	表示言語
+Invitation copied. Friends can paste it in Join room and create their own characters.	招待をコピーしました。友達は「ルームに参加」に貼り付けてキャラクターを作成できます。
+Invitation from host	ホストからの招待
+Join a LAN room	LAN ルームに参加
+Join room	ルームに参加
+Keep draft	草案を保持
+Keep playing	続けて遊ぶ
+Language	言語
+Last opened	最終閲覧
+Latest	最新へ
+Library	ライブラリ
+Library preferences	ライブラリの設定
+Line spacing	行間
+Load earlier passages	以前の文章を読み込む
+Loading…	読み込み中…
+Lobby	準備室
+Local	ローカル
+Local servers	ローカルサーバー
+Manage providers, endpoints, and the default for new stories.	提供元、接続先と新規物語のモデルを管理します。
+Match the interface	表示言語に合わせる
+Model ID	モデル ID
+Model connections	モデル接続
+Model gateways	モデルゲートウェイ
+Model settings	モデル設定
+Models & services	モデルとサービス
+Move saves	保存先を移す
+Multiplayer	マルチプレイ
+Multiplayer story · Before play	複数人の物語 · 開始前
+My stories	自分の物語
+Name	名前
+Narrow	狭い
+Network address for invitations	招待用ネットワークアドレス
+New stories	新しい物語
+New story	新しい物語
+Next, each player writes or generates their own character.	次に、各プレイヤーが自分のキャラクターを書いたり生成したりします。
+Nickname	ニックネーム
+No archived worlds.	アーカイブされた世界はありません。
+No external story calls recorded.	外部モデルへの記録はありません。
+No matching settings	設定が見つかりません
+No matching worlds in this language. Import, write or create one with AI.	この言語の世界が見つかりません。読み込み、自作、AI 創作が利用できます。
+No model connected	モデル未接続
+No stories match this search.	該当する物語はありません。
+No worlds in this language yet.	この言語の世界はまだありません。
+Offline	オフライン
+On next launch, DeepFantasy copies and checks your saves before switching folders.	次回起動時にコピーと検証を行ってから保存先を切り替えます。
+Open folder	フォルダーを開く
+Open setup for The Last Crossing from the library.	ライブラリからプリセットの設定を開きます。
+Open story	物語を開く
+Opening	導入
+Out	出力
+Output tokens	出力トークン
+Overview	概要
+Paused	一時停止
+Pending move to 	移動予定先：
+Personal cache, possibly incomplete	個人キャッシュ（欠落の可能性あり）
+Play setup	プレイ設定
+Play solo or host a room on your local network.	一人で遊ぶか、LAN ルームを開催します。
+Players	プレイヤー
+Players at the table	参加プレイヤー
+Prefills how long players have to submit an action.	行動を提出できる時間の既定値です。
+Prepare	準備する
+Preselects solo or a multiplayer room.	ソロか複数人かの既定値です。
+Preset world	プリセットワールド
+Presets and your collection	プリセットとコレクション
+Preview room	ルームを確認
+Prologue	序章
+Propose ending	終幕を提案
+Provider rate limit or quota reached. Retry later.	利用頻度または枠の上限です。後で再試行してください。
+Random character with AI	AI でランダム生成
+Read background	背景を全文表示
+Reading behavior	読書動作
+Recently opened	最近開いた順
+Reconnect	再接続
+Reconnect to host	ホストに再接続
+Refresh	更新
+Refresh addresses	アドレスを更新
+Reload draft	草案を再読み込み
+Replace your character draft?	キャラクター草案を置き換えますか？
+Replay & export	再読・書き出し
+Resolving actions…	行動を判定中…
+Restore	復元
+Retry	再試行
+Retry this turn	このターンを再試行
+Return to play	プレイに戻る
+Round {round}	第 {round} ターン
+Save a shared setting and opening. Each new story in a world can have a different cast.	共通の背景と導入を保存します。同じ世界でも物語ごとに人物を変えられます。
+Save world	世界を保存
+Saved	保存済み
+Saved worlds	保存済みワールド
+Scroll to a new passage when you are near the bottom.	末尾付近にいる時、新しい文章へスクロールします。
+Search settings	設定を検索
+Search stories by title	タイトルで検索
+Search worlds	ワールドを検索
+Sets spacing between lines of story text.	物語本文の行間を設定します。
+Sets spacing in lists, forms, and navigation.	一覧、フォームとナビゲーションの間隔を設定します。
+Sets the narrative language and available worlds.	物語の言語と利用可能な世界を設定します。
+Setting	世界設定
+Settings	設定
+Settings search	設定検索
+Shared world	共通の世界
+Show continue playing	続きから遊ぶを表示
+Show key	キーを表示
+Show starter story	プリセットの入口を表示
+Show the last playable story opened on this device.	この端末で最後に開いた続行可能な物語を表示します。
+Solo	ソロ
+Solo story · Before play	ソロの物語 · 開始前
+Standard	標準
+Start a story here	この世界で始める
+Start with your idea	あなたのアイデアから
+Storage	保存先
+Storage location	保存先
+Stories	物語
+Stories you create or join will be here when you return.	作成・参加した物語はここから再開できます。
+Story	物語
+Story actions	物語の操作
+Story and replay	物語と再読
+Story defaults	物語の初期設定
+Story language	物語の言語
+Story library	物語ライブラリ
+Story mode	物語モード
+Story progression	物語の進行
+Story replay	物語を再読
+Submissions for this round are closed.	このターンの受付は終了しました。
+Submissions have closed. Your draft is retained.	受付は終了しました。草案は保存されています。
+Submit action	行動を送信
+Submitted	送信済み
+Switch saved model	保存モデルを切り替え
+Test connection	接続をテスト
+Text size	文字サイズ
+The Last Crossing	閉館前の取り違え
+The last move failed. Your original saves are open.	移動に失敗したため、元のデータを使用しています。
+The model did not complete its response. Retry the request.	応答が未完了です。再試行してください。
+The model did not return the expected JSON.	応答が必要な JSON 形式ではありません。
+The model reached its output limit. Retry the request.	出力上限に達しました。再試行してください。
+The model repeated an existing world. Generate it again.	既存の世界が繰り返されました。再生成してください。
+The model returned no text.	モデルが本文を返しませんでした。
+The model service is unavailable.	モデルサービスを利用できません。
+The model service rejected this request.	モデルサービスが要求を拒否しました。
+The new draft will replace the name, background and traits when it is ready.	生成後、名前、経歴と性格が新しい草案に置き換わります。
+The provider declined billing. Check account credit or quota.	課金要求が拒否されました。残高や利用枠を確認してください。
+The room is full or play has started.	ルームが満員か開始済みです。
+The scene has changed. Check the current round.	状況が変わりました。現在のターンを確認してください。
+The world background is too short. Generate it again.	世界の背景が短すぎます。再生成してください。
+These values prefill new stories. You can change them before creating a room.	新しい物語に使う初期値です。ルーム作成前に変更できます。
+This setting exceeds 12 KB. Shorten it to save.	背景が12 KBを超えています。短くして保存してください。
+This story is paused.	物語は一時停止中です。
+This turn could not be processed.	このターンを処理できませんでした。
+This turn exceeded the request's context limit.	このターンの情報が文脈上限を超えました。
+Traits (optional, comma-separated)	性格（任意、カンマ区切り）
+Try the starter story	プリセットを試す
+Try “language”, “model”, or “storage”.	「言語」「モデル」「保存先」などで検索。
+Turn time in seconds (blank for unlimited)	行動時間（秒、空欄で無制限）
+Unlimited	無制限
+Usage	使用量
+Use a valid HTTPS base URL. Loopback HTTP is allowed for local servers.	有効な HTTPS URL を指定してください。ローカルではループバック HTTP が使えます。
+Use the host’s invitation on the same local network.	同じ LAN でホストの招待を使用してください。
+Used for narration, characters, and worlds.	物語、人物と世界に使用します。
+Verification sends one sample input. Use a model with JSON output, and tool calling for multiplayer conflicts.	検証ではテスト入力を1件送信します。JSON 出力と、多人競合時のツール呼び出しが必要です。
+Verify and set as default	検証して既定に設定
+Waiting for actions…	行動を待っています…
+What do you do?	どうしますか？
+What will you do?	どう行動しますか？
+Wide	広い
+World background	世界の背景
+World generation failed. Try again.	世界の生成に失敗しました。再試行してください。
+World library	ワールドライブラリ
+World saved.	世界を保存しました。
+World saved. You can now start a story here.	世界を保存しました。ここで物語を始められます。
+World title	ワールド名
+Worlds	ワールド
+Write a setting	背景を書く
+Write or import	書く・読み込む
+Use a name from the world to play that person, create someone new, or ask AI for a draft.	作中の名前でその人物を演じることも、新しい人物を作ったり AI に下書きを頼んだりすることもできます。
+Actions, thoughts or “spoken words”	行動、思い、または「台詞」
+Another player has claimed this character. Choose a different name.	この人物は他のプレイヤーが選びました。別の名前を選んでください。
+Write who you are in this world, or generate a draft and make it your own.	この世界での自分を書いてください。草案を生成して編集することもできます。
+Write your own	自分で書く
+Writing the continuation…	続きを執筆中…
+Writing the ending…	終章を執筆中…
+Writing the setting and opening. The world will appear here when ready.	背景と導入を創作中です。完成するとここに表示されます。
+Your action	あなたの行動
+Your character	あなたのキャラクター
+Your identity has no access to this action.	この操作の権限がありません。
+Your library is empty	ライブラリは空です
+You’re offline. Your draft is saved on this device.	オフラインです。草案はこの端末に保存されています。
+You’re ready. The host will start the story.	準備完了です。ホストの開始を待ちます。
+{count} open seats	空席 {count}
+{count} players	{count} 人
+{count} ready	{count} 人準備完了
+{count} seconds	{count} 秒
+{count} stories	物語 {count} 件
+{count}s left	残り {count} 秒
+{stage} failed. Retrying shortly…	{stage}に失敗しました。まもなく再試行します…
+{stage} failed. {reason} Your submitted action is saved.	{stage}に失敗しました。{reason} 提出済みの行動は保存されています。
+Random	ランダム
+Modern life	現代の日常
+Relationships and growth	人間関係と成長
+Travel and adventure	旅と冒険
+Fantasy and myth	ファンタジーと神話
+Eastern fantasy and wuxia	東洋ファンタジーと武侠
+Science fiction and the future	SFと未来
+Mystery and deduction	ミステリーと推理
+History and alternate history	歴史と架空歴史
+Management and building	経営と建設
+Disaster and survival	災害とサバイバル
+Thriller and horror	スリラーとホラー
+Surrealism and fables	シュールと寓話
+Warm and comforting	温かく癒やされる
+Light and humorous	軽快でユーモラス
+Romantic and lyrical	ロマンチックで詩的
+Wondrous and dreamlike	不思議で夢のような
+Mysterious and suspenseful	謎めいて引き込まれる
+Tense and thrilling	緊迫してスリリング
+Bold and uplifting	熱く勇気が湧く
+Eerie and frightening	不気味で恐ろしい
+Story type	物語のジャンル
+Story mood	物語の雰囲気
+Creative preferences	創作の希望
+Extra ideas (optional)	追加のアイデア（任意）
+Generate world	世界を生成
+Preview and edit	プレビューと編集
+Return to preview	プレビューに戻る
+Story opening	物語の導入
+The opening exceeds 2,600 characters. Shorten it to save.	導入が2600文字を超えています。短くして保存してください。
+Regenerate with the same preferences	同じ条件で再生成
+Adjust preferences	希望を変更
+Writing the setting and opening…	世界の背景と導入を生成中…
+Could not read generation status. Generate again.	生成状況を確認できません。再生成してください。
+Settings saved in your world library	世界ライブラリに保存した設定
+Shared world → Your characters → Play	世界 → キャラクター → プレイ
+Back to worlds	世界ライブラリに戻る
+Help	ヘルプ
+Getting started guide	はじめてのガイド
+View guide	ガイドを見る
+Prepare your world	世界を用意する
+Move the story forward	行動で物語を進める
+Skip	スキップ
+Back	戻る
+Next	次へ
+Get started	はじめる
+In Settings, open Model connections, choose a provider, and verify the connection. Your model creates worlds and continues stories.	設定の「モデル接続」でサービスを選び、接続を確認します。選んだモデルが世界を作り、物語を続けます。
+Start a new story with AI, import a file, write a setting, or choose a saved world. Review and edit an AI-generated setting and opening before continuing.	新しい物語では AI で世界を作成するほか、ファイルの読み込み、自作、保存済みの世界を選べます。生成した背景と導入は進む前に編集できます。
+In the lobby, each player writes a character or edits one generated with AI. For multiplayer, invite friends on the same local network.	ロビーでは各プレイヤーが自分でキャラクターを書いたり、AI が生成した案を編集したりできます。複数人で遊ぶときは同じローカルネットワークの友人を招待します。
+Write what your character attempts. AI continues from the action and setting. Pick up your story later from the library.	キャラクターが試みる行動を書きます。AI がその行動と世界の設定に沿って続きを描きます。後でライブラリから再開できます。

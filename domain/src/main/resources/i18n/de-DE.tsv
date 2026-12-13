@@ -1,0 +1,367 @@
+01 Shared world   /   02 Your characters   /   03 Play	01 Welt   /   02 Figuren   /   03 Spielen
+A conclusion is available. Keep acting, or ask the host to open an ending vote.	Ein Abschluss ist möglich. Spiele weiter oder bitte um eine Abstimmung zum Ende.
+A new setting and opening	Neue Welt und Einstieg
+AI builds daily life, history, rules, relationships and an actionable opening, combining fresh ideas and avoiding recent worlds.	Die KI gestaltet Alltag, Geschichte, Regeln, Beziehungen und einen spielbaren Einstieg mit neuen Ideen und Abstand zu bisherigen Welten.
+API base URL	API-Basis-URL
+API key (if required)	API-Schlüssel (falls nötig)
+Accepted. Waiting for other players.	Angenommen. Warte auf die anderen.
+Access the save folder or schedule a move on the next launch.	Öffne den Speicherordner oder plane einen Umzug beim Neustart.
+Action accepted. Waiting for the next passage.	Handlung angenommen. Warte auf den nächsten Abschnitt.
+Action resolution	Handlungsauswertung
+Add a model connection	Modellverbindung hinzufügen
+Adjust interface density and story typography.	Passe Oberflächendichte und Textdarstellung an.
+Advancing the story…	Geschichte wird fortgesetzt…
+Age	Alter
+Agree	Zustimmen
+Agree and join	Zustimmen und beitreten
+All	Alle
+All models	Alle Modelle
+App	App
+Appearance	Darstellung
+Applies to navigation, buttons, and status labels.	Für Navigation, Schaltflächen und Statusanzeigen.
+Archive	Archivieren
+Archived	Archiviert
+At least two players must join, and everyone at the table must confirm a character.	Mindestens zwei Personen müssen beitreten und alle müssen ihre Figur bestätigen.
+Authentication failed. Check your API key and model access.	Anmeldung fehlgeschlagen. Prüfe API-Schlüssel und Modellzugriff.
+Available	Verfügbar
+Back to library	Zurück zur Bibliothek
+Back to story	Zurück zur Geschichte
+Background and reason for being here	Hintergrund und Grund der Anwesenheit
+Begin a story	Eine Geschichte beginnen
+Begin the story	Geschichte starten
+Branching script	Verzweigtes Skript
+By joining you allow this model to process actions, characters, history, world and director facts, and the host to reuse shared public material.	Mit dem Beitritt erlaubst du dem Modell die Verarbeitung von Handlungen, Figuren, Verlauf, Welt und Regiefakten sowie der Spielleitung die Wiederverwendung öffentlicher gemeinsamer Inhalte.
+By title	Nach Titel
+Cached tokens	Zwischengespeicherte Tokens
+Call details	Aufrufdetails
+Calls	Aufrufe
+Cancel move	Verschieben abbrechen
+Changes the size of story and replay text.	Schriftgröße für Geschichte und Rückblick.
+Character details	Figurendetails
+Character ready	Figur bereit
+Check the entered details and try again.	Prüfe die Eingaben und versuche es erneut.
+Checking your intent…	Absicht wird geprüft…
+Choose a TXT / Markdown file	TXT / Markdown auswählen
+Choose how stories are sorted when the library opens.	Sortierung beim Öffnen der Bibliothek.
+Choose location	Speicherort wählen
+Choose the app language and how to follow the story.	Wähle Sprache und Leseverhalten.
+Choose what the library shows up front.	Wähle, was die Bibliothek zuerst zeigt.
+Clear search	Suche löschen
+Clear search and filters	Suche und Filter löschen
+Close submissions	Handlungseingabe schließen
+Cloud	Cloud
+Cloud providers	Cloud-Anbieter
+Co-create	Gemeinsam gestalten
+Collapse	Einklappen
+Comfortable	Großzügig
+Compact	Kompakt
+Completed	Abgeschlossen
+Confirm character	Figur bestätigen
+Connect a model in Settings. Legacy offline samples are disabled; start a new story with a saved world.	Verbinde ein Modell in den Einstellungen. Alte Offline-Beispiele sind deaktiviert; beginne eine neue Geschichte in einer gespeicherten Welt.
+Connect a model to create and play. You can preview presets or prepare your own setting first.	Verbinde ein Modell zum Erstellen und Spielen. Vorher kannst du Vorlagen ansehen oder deinen Hintergrund vorbereiten.
+Connect an AI model	KI-Modell verbinden
+Connect to a local network to invite players.	Verbinde dich zum Einladen mit einem lokalen Netz.
+Connection lost. Waiting to reconnect.	Verbindung verloren. Warte auf erneute Verbindung.
+Connection saved for new stories	Verbindung gespeichert
+Connection verified	Verbindung geprüft
+Continuation	Fortsetzung
+Continue	Weiter
+Continue playing	Weiterspielen
+Continue to lobby	Weiter zur Vorbereitung
+Copy invitation	Einladung kopieren
+Copy path	Pfad kopieren
+Could not connect. Check the URL and network, and start the local server if applicable.	Keine Verbindung. Prüfe URL und Netzwerk; starte gegebenenfalls den lokalen Server.
+Could not load the draft.	Entwurf konnte nicht geladen werden.
+Could not read generation status. Reopen the world library.	Status nicht lesbar. Öffne die Weltenbibliothek erneut.
+Couldn't open the folder. Copy the path to access it.	Ordner konnte nicht geöffnet werden. Kopiere den Pfad.
+Create with AI	Mit KI erstellen
+Create world and continue	Welt erstellen und weiter
+Create your character	Deine Figur erstellen
+Creating character	Figur wird erstellt
+Creating the world	Welt wird erstellt
+Creating world…	Welt wird erstellt…
+Current saves	Aktuelle Spielstände
+Custom	Benutzerdefiniert
+Custom OpenAI-compatible endpoint	OpenAI-kompatibler Endpunkt
+Data	Daten
+Data folder	Datenordner
+Data folder path copied	Datenpfad kopiert
+Default for new stories	Modell für neue Geschichten
+Default model switched	Standardmodell geändert
+Default player count	Standardanzahl Spielender
+Default sort order	Standardsortierung
+Default story language	Standardsprache der Geschichte
+Default turn time	Standardzugzeit
+Describe the place, daily life, rules, history and starting situation. Saved worlds can be reused.	Beschreibe Ort, Alltag, Regeln, Geschichte und Ausgangslage. Gespeicherte Welten sind wiederverwendbar.
+Desktop layout	Desktop-Layout
+Drafting character…	Figurenentwurf entsteht…
+Earlier passages are temporarily unavailable.	Frühere Abschnitte sind vorübergehend nicht verfügbar.
+Ending	Ende
+Ending generation	Ende erstellen
+Ending vote	Abstimmung zum Ende
+Endpoint or model not found. Check the base URL, API type and model ID.	Endpunkt oder Modell nicht gefunden. Prüfe URL, API-Typ und Modell-ID.
+Epilogue	Epilog
+Equipment	Ausrüstung
+Existing stories keep the model they started with.	Bestehende Geschichten behalten ihr ursprüngliches Modell.
+Focus reading	Lesemodus
+Follow new passages	Neuen Abschnitten folgen
+Gender	Geschlecht
+General	Allgemein
+Generate a world	Welt erstellen
+Generate draft	Entwurf erstellen
+Generated story	Erstellte Geschichte
+Hesitate	Kurz zögern
+Hide key	Schlüssel verbergen
+Host	Spielleitung
+Import TXT / MD	TXT / MD importieren
+Import a file	Datei importieren
+In	Eingabe
+In lobby	In Vorbereitung
+In progress	Läuft
+Input tokens	Eingabetokens
+Inspect recorded model calls and token usage.	Prüfe erfasste Aufrufe und Tokenverbrauch.
+Interface density	Oberflächendichte
+Interface language	Anzeigesprache
+Invitation copied. Friends can paste it in Join room and create their own characters.	Einladung kopiert. Andere können sie unter Raum beitreten einfügen und ihre Figuren erstellen.
+Invitation from host	Einladung der Spielleitung
+Join a LAN room	Raum im lokalen Netz beitreten
+Join room	Raum beitreten
+Keep draft	Entwurf behalten
+Keep playing	Weiterspielen
+Language	Sprache
+Last opened	Zuletzt geöffnet
+Latest	Neuester Abschnitt
+Library	Bibliothek
+Library preferences	Bibliothekseinstellungen
+Line spacing	Zeilenabstand
+Load earlier passages	Frühere Abschnitte laden
+Loading…	Laden…
+Lobby	Vorbereitung
+Local	Lokal
+Local servers	Lokale Server
+Manage providers, endpoints, and the default for new stories.	Verwalte Anbieter, Endpunkte und das Standardmodell.
+Match the interface	Wie die Oberfläche
+Model ID	Modell-ID
+Model connections	Modellverbindungen
+Model gateways	Modell-Gateways
+Model settings	Modelleinstellungen
+Models & services	Modelle und Dienste
+Move saves	Spielstände verschieben
+Multiplayer	Mehrspieler
+Multiplayer story · Before play	Mehrspielergeschichte · Vorbereitung
+My stories	Meine Geschichten
+Name	Name
+Narrow	Eng
+Network address for invitations	Netzwerkadresse für Einladungen
+New stories	Neue Geschichten
+New story	Neue Geschichte
+Next, each player writes or generates their own character.	Danach schreibt oder generiert jede Person ihre eigene Figur.
+Nickname	Spitzname
+No archived worlds.	Keine archivierten Welten.
+No external story calls recorded.	Keine externen Aufrufe aufgezeichnet.
+No matching settings	Keine passenden Einstellungen
+No matching worlds in this language. Import, write or create one with AI.	Keine passende Welt in dieser Sprache. Importiere, schreibe oder erstelle mit KI.
+No model connected	Kein Modell verbunden
+No stories match this search.	Keine passenden Geschichten.
+No worlds in this language yet.	Noch keine Welten in dieser Sprache.
+Offline	Offline
+On next launch, DeepFantasy copies and checks your saves before switching folders.	Beim nächsten Start werden Spielstände vor dem Ordnerwechsel kopiert und geprüft.
+Open folder	Ordner öffnen
+Open setup for The Last Crossing from the library.	Öffnet die Vorbereitung von Die letzte Überfahrt aus der Bibliothek.
+Open story	Geschichte öffnen
+Opening	Einstieg
+Out	Ausgabe
+Output tokens	Ausgabetokens
+Overview	Übersicht
+Paused	Pausiert
+Pending move to 	Geplantes Ziel: 
+Personal cache, possibly incomplete	Persönlicher Cache, möglicherweise unvollständig
+Play setup	Spieleinstellungen
+Play solo or host a room on your local network.	Spiele allein oder hoste einen Raum im lokalen Netz.
+Players	Spielende
+Players at the table	Spielende am Tisch
+Prefills how long players have to submit an action.	Vorgabe für die Zeit zur Handlungseingabe.
+Prepare	Vorbereiten
+Preselects solo or a multiplayer room.	Vorgabe für Solo- oder Mehrspielerraum.
+Preset world	Vorgegebene Welt
+Presets and your collection	Vorlagen und Sammlung
+Preview room	Raum prüfen
+Prologue	Prolog
+Propose ending	Ende vorschlagen
+Provider rate limit or quota reached. Retry later.	Anfrage- oder Kontingentgrenze erreicht. Versuche es später.
+Random character with AI	Zufällige Figur mit KI
+Read background	Hintergrund lesen
+Reading behavior	Leseverhalten
+Recently opened	Zuletzt geöffnet
+Reconnect	Neu verbinden
+Reconnect to host	Mit Spielleitung verbinden
+Refresh	Aktualisieren
+Refresh addresses	Adressen aktualisieren
+Reload draft	Entwurf neu laden
+Replace your character draft?	Figurenentwurf ersetzen?
+Replay & export	Rückblick und Export
+Resolving actions…	Handlungen werden ausgewertet…
+Restore	Wiederherstellen
+Retry	Erneut versuchen
+Retry this turn	Diesen Zug wiederholen
+Return to play	Zurück zum Spiel
+Round {round}	Runde {round}
+Save a shared setting and opening. Each new story in a world can have a different cast.	Speichere Welt und Einstieg. Jede neue Geschichte kann andere Figuren haben.
+Save world	Welt speichern
+Saved	Gespeichert
+Saved worlds	Gespeicherte Welten
+Scroll to a new passage when you are near the bottom.	Scrollt zum neuen Abschnitt, wenn du nahe am Ende bist.
+Search settings	Einstellungen suchen
+Search stories by title	Nach Titel suchen
+Search worlds	Welten suchen
+Sets spacing between lines of story text.	Zeilenabstand im Erzähltext.
+Sets spacing in lists, forms, and navigation.	Abstände in Listen, Formularen und Navigation.
+Sets the narrative language and available worlds.	Sprache der Erzählung und verfügbaren Welten.
+Setting	Welthintergrund
+Settings	Einstellungen
+Settings search	Einstellungssuche
+Shared world	Gemeinsame Welt
+Show continue playing	Weiterspielen anzeigen
+Show key	Schlüssel anzeigen
+Show starter story	Vorbereitete Geschichte anzeigen
+Show the last playable story opened on this device.	Zeigt die zuletzt geöffnete spielbare Geschichte.
+Solo	Allein
+Solo story · Before play	Sologeschichte · Vorbereitung
+Standard	Standard
+Start a story here	Geschichte hier beginnen
+Start with your idea	Mit deiner Idee beginnen
+Storage	Speicher
+Storage location	Speicherort
+Stories	Geschichten
+Stories you create or join will be here when you return.	Erstellte und beigetretene Geschichten findest du hier wieder.
+Story	Geschichte
+Story actions	Geschichtenaktionen
+Story and replay	Geschichte und Rückblick
+Story defaults	Vorgaben für Geschichten
+Story language	Sprache der Geschichte
+Story library	Geschichtenbibliothek
+Story mode	Geschichtenmodus
+Story progression	Geschichtenfortschritt
+Story replay	Geschichte erneut lesen
+Submissions for this round are closed.	Eingaben für diesen Zug sind geschlossen.
+Submissions have closed. Your draft is retained.	Eingaben geschlossen. Dein Entwurf bleibt erhalten.
+Submit action	Handlung senden
+Submitted	Gesendet
+Switch saved model	Gespeichertes Modell wechseln
+Test connection	Verbindung prüfen
+Text size	Schriftgröße
+The Last Crossing	Die letzte Überfahrt
+The last move failed. Your original saves are open.	Verschieben fehlgeschlagen. Die ursprünglichen Spielstände sind geöffnet.
+The model did not complete its response. Retry the request.	Antwort unvollständig. Wiederhole die Anfrage.
+The model did not return the expected JSON.	Die Antwort entspricht nicht dem erwarteten JSON.
+The model reached its output limit. Retry the request.	Ausgabelimit erreicht. Wiederhole die Anfrage.
+The model repeated an existing world. Generate it again.	Das Modell hat eine vorhandene Welt wiederholt. Erstelle sie erneut.
+The model returned no text.	Das Modell hat keinen Text zurückgegeben.
+The model service is unavailable.	Der Modelldienst ist nicht verfügbar.
+The model service rejected this request.	Der Modelldienst hat die Anfrage abgelehnt.
+The new draft will replace the name, background and traits when it is ready.	Der fertige Entwurf ersetzt Name, Hintergrund und Eigenschaften.
+The provider declined billing. Check account credit or quota.	Abrechnung abgelehnt. Prüfe Guthaben oder Kontingent.
+The room is full or play has started.	Der Raum ist voll oder das Spiel hat begonnen.
+The scene has changed. Check the current round.	Die Szene hat sich geändert. Prüfe den aktuellen Zug.
+The world background is too short. Generate it again.	Der Welthintergrund ist zu kurz. Erstelle ihn erneut.
+These values prefill new stories. You can change them before creating a room.	Vorgaben für neue Geschichten, vor der Raumerstellung änderbar.
+This setting exceeds 12 KB. Shorten it to save.	Der Hintergrund überschreitet 12 KB. Kürze ihn zum Speichern.
+This story is paused.	Diese Geschichte ist pausiert.
+This turn could not be processed.	Dieser Zug konnte nicht verarbeitet werden.
+This turn exceeded the request's context limit.	Dieser Zug überschreitet das Kontextlimit.
+Traits (optional, comma-separated)	Eigenschaften (optional, durch Kommas getrennt)
+Try the starter story	Vorbereitete Geschichte spielen
+Try “language”, “model”, or “storage”.	Versuche „Sprache“, „Modell“ oder „Speicher“.
+Turn time in seconds (blank for unlimited)	Zugzeit in Sekunden (leer: unbegrenzt)
+Unlimited	Unbegrenzt
+Usage	Nutzung
+Use a valid HTTPS base URL. Loopback HTTP is allowed for local servers.	Verwende eine gültige HTTPS-URL. Für lokale Server ist Loopback-HTTP erlaubt.
+Use the host’s invitation on the same local network.	Verwende die Einladung im selben lokalen Netz.
+Used for narration, characters, and worlds.	Für Erzählung, Figuren und Welten.
+Verification sends one sample input. Use a model with JSON output, and tool calling for multiplayer conflicts.	Die Prüfung sendet eine Testeingabe. Das Modell braucht JSON-Ausgabe und Werkzeugaufrufe für Mehrspielerkonflikte.
+Verify and set as default	Prüfen und als Standard setzen
+Waiting for actions…	Warte auf Handlungen…
+What do you do?	Was tust du?
+What will you do?	Was wirst du tun?
+Wide	Weit
+World background	Hintergrund der Welt
+World generation failed. Try again.	Welterstellung fehlgeschlagen. Versuche es erneut.
+World library	Weltenbibliothek
+World saved.	Welt gespeichert.
+World saved. You can now start a story here.	Welt gespeichert. Du kannst hier eine Geschichte beginnen.
+World title	Name der Welt
+Worlds	Welten
+Write a setting	Hintergrund schreiben
+Write or import	Schreiben oder importieren
+Use a name from the world to play that person, create someone new, or ask AI for a draft.	Übernimm eine Figur mit ihrem Namen, erfinde eine neue oder bitte die KI um einen Entwurf.
+Actions, thoughts or “spoken words”	Handlungen, Gedanken oder „Gesagtes“
+Another player has claimed this character. Choose a different name.	Diese Figur wird bereits gespielt. Wähle einen anderen Namen.
+Write who you are in this world, or generate a draft and make it your own.	Beschreibe deine Rolle in dieser Welt oder erstelle einen Entwurf zum Anpassen.
+Write your own	Selbst schreiben
+Writing the continuation…	Fortsetzung wird geschrieben…
+Writing the ending…	Ende wird geschrieben…
+Writing the setting and opening. The world will appear here when ready.	Hintergrund und Einstieg entstehen. Die fertige Welt erscheint hier.
+Your action	Deine Handlung
+Your character	Deine Figur
+Your identity has no access to this action.	Du hast keinen Zugriff auf diese Aktion.
+Your library is empty	Deine Bibliothek ist leer
+You’re offline. Your draft is saved on this device.	Du bist offline. Dein Entwurf ist auf diesem Gerät gespeichert.
+You’re ready. The host will start the story.	Du bist bereit. Die Spielleitung startet die Geschichte.
+{count} open seats	{count} freie Plätze
+{count} players	{count} Spielende
+{count} ready	{count} bereit
+{count} seconds	{count} Sekunden
+{count} stories	{count} Geschichten
+{count}s left	Noch {count}s
+{stage} failed. Retrying shortly…	{stage} fehlgeschlagen. Wiederholung folgt…
+{stage} failed. {reason} Your submitted action is saved.	{stage} fehlgeschlagen. {reason} Deine Handlung ist gespeichert.
+Random	Zufällig
+Modern life	Modernes Leben
+Relationships and growth	Beziehungen und Entwicklung
+Travel and adventure	Reise und Abenteuer
+Fantasy and myth	Fantasy und Mythen
+Eastern fantasy and wuxia	Östliche Fantasy und Wuxia
+Science fiction and the future	Science-Fiction und Zukunft
+Mystery and deduction	Krimi und Rätsel
+History and alternate history	Historisches und Alternativgeschichte
+Management and building	Wirtschaft und Aufbau
+Disaster and survival	Katastrophen und Überleben
+Thriller and horror	Thriller und Horror
+Surrealism and fables	Surrealismus und Fabeln
+Warm and comforting	Warm und tröstlich
+Light and humorous	Leicht und humorvoll
+Romantic and lyrical	Romantisch und poetisch
+Wondrous and dreamlike	Wunderbar und traumhaft
+Mysterious and suspenseful	Geheimnisvoll und rätselhaft
+Tense and thrilling	Packend und rasant
+Bold and uplifting	Mutig und mitreißend
+Eerie and frightening	Düster und unheimlich
+Story type	Geschichtentyp
+Story mood	Stimmung
+Creative preferences	Kreative Vorgaben
+Extra ideas (optional)	Weitere Ideen (optional)
+Generate world	Welt erzeugen
+Preview and edit	Vorschau und Bearbeitung
+Return to preview	Zurück zur Vorschau
+Story opening	Einstieg der Geschichte
+The opening exceeds 2,600 characters. Shorten it to save.	Der Einstieg hat mehr als 2600 Zeichen. Kürze ihn vor dem Speichern.
+Regenerate with the same preferences	Mit denselben Vorgaben neu erzeugen
+Adjust preferences	Vorgaben ändern
+Writing the setting and opening…	Welt und Einstieg werden geschrieben…
+Could not read generation status. Generate again.	Erzeugungsstatus konnte nicht gelesen werden. Erneut versuchen.
+Settings saved in your world library	Gespeicherte Welten aus deiner Sammlung
+Shared world → Your characters → Play	Welt → Figuren → Spielen
+Back to worlds	Zurück zur Weltsammlung
+Help	Hilfe
+Getting started guide	Kurzanleitung
+View guide	Anleitung ansehen
+Prepare your world	Eine Welt vorbereiten
+Move the story forward	Die Geschichte weiterspielen
+Skip	Überspringen
+Back	Zurück
+Next	Weiter
+Get started	Loslegen
+In Settings, open Model connections, choose a provider, and verify the connection. Your model creates worlds and continues stories.	Öffne die Modellverbindungen in den Einstellungen, wähle einen Anbieter und prüfe die Verbindung. Dein Modell erstellt Welten und erzählt Geschichten weiter.
+Start a new story with AI, import a file, write a setting, or choose a saved world. Review and edit an AI-generated setting and opening before continuing.	Erstelle eine Welt mit KI, importiere eine Datei, schreibe einen Hintergrund oder wähle eine gespeicherte Welt. Prüfe und bearbeite den erzeugten Hintergrund und Einstieg, bevor du fortfährst.
+In the lobby, each player writes a character or edits one generated with AI. For multiplayer, invite friends on the same local network.	In der Lobby schreibt jede Person ihre Figur selbst oder bearbeitet einen KI-Entwurf. Lade für gemeinsames Spielen Freunde aus demselben lokalen Netz ein.
+Write what your character attempts. AI continues from the action and setting. Pick up your story later from the library.	Schreibe, was deine Figur versucht. Die KI erzählt ausgehend von Handlung und Welt weiter. Später kannst du die Geschichte aus der Bibliothek fortsetzen.
